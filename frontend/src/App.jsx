@@ -604,7 +604,6 @@ function DashboardPage() {
             </Panel>
           </div>
         </div>
-        <Assistant compact />
       </div>
     </>
   );

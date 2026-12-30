@@ -141,7 +141,7 @@ button:focus-visible, a:focus-visible, input:focus-visible, select:focus-visible
 .kpi-main small { color: #9bb3dc; font-size: 8px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
 .sparkline { width: 68px; height: 32px; flex: 0 0 auto; align-self: flex-end; margin-bottom: 3px; opacity: .9; }
 
-.dashboard-layout { display: grid; grid-template-columns: minmax(0, 1fr) 222px; gap: 12px; align-items: stretch; margin-bottom: 13px; }
+.dashboard-layout { display: grid; grid-template-columns: minmax(0, 1fr); gap: 12px; align-items: stretch; margin-bottom: 13px; }
 .analytics-area { min-width: 0; display: flex; flex-direction: column; gap: 10px; }
 .top-charts { display: grid; grid-template-columns: 2.1fr 1fr 1.65fr; gap: 10px; min-height: 205px; }
 .bottom-charts { display: grid; grid-template-columns: 1.08fr 1.15fr 1.15fr; gap: 10px; min-height: 420px; align-items: stretch; }
@@ -357,7 +357,7 @@ button:focus-visible, a:focus-visible, input:focus-visible, select:focus-visible
   .nav-link { padding: 8px 9px; font-size: 10px; gap: 5px; }
   .top-actions { gap: 5px; }
   .location-badge { font-size: 0; gap: 0; padding: 0 8px; }.location-badge svg { width: 14px; height: 14px; }
-  .dashboard-layout { grid-template-columns: minmax(0,1fr) 210px; }
+  .dashboard-layout { grid-template-columns: minmax(0, 1fr); }
   .top-charts { grid-template-columns: 1.7fr 1fr 1.4fr; }
   .college-table th:nth-child(4), .college-table td:nth-child(4) { width: 67px; }
   .sparkline { width: 50px; }
