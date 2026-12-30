@@ -213,7 +213,7 @@ def query_college_funding(query: str) -> Dict[str, Any]:
     q_norm = _norm_text(query)
 
     # Stopwords to remove when matching college names
-    stop = {"how", "much", "fund", "funding", "details", "received", "recieved", "sanctioned", "in", "the", "year", "of", "for", "college", "show", "get", "total", "amount", "projects"}
+    stop = {"how", "much", "fund", "funding", "details", "department", "departments", "wise", "branch", "branches", "received", "recieved", "sanctioned", "in", "the", "year", "of", "for", "college", "show", "get", "total", "amount", "projects"}
     q_tokens = [t for t in q_norm.split() if t not in stop and not t.isdigit()]
     q_clean = " ".join(q_tokens)
 
@@ -498,7 +498,7 @@ def answer_structured_query(query: str) -> Dict[str, Any]:
     sub = proj.copy()
 
     if college_name:
-        sub = sub[sub["college_name"] == college_name]
+        sub = sub[sub["college_name"].apply(_norm_text) == _norm_text(college_name)]
     if year_filters:
         sub = sub[sub["academic_year"].isin(year_filters)]
     if series_filter:

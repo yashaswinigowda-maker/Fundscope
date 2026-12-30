@@ -561,12 +561,6 @@ function Assistant({ compact = false }) {
         {busy && <div className="chat-message assistant typing" role="status"><div className="message-label">FundScope AI</div><span>Searching processed records and PDF sources</span><i /><i /><i /></div>}
         <div ref={endOfMessagesRef} />
       </div>
-      <div className="suggestion-area">
-        <div className="suggestion-heading"><Sparkles size={14} /> Suggested questions</div>
-        <div className={`suggestions ${compact ? "compact-suggestions" : ""}`}>
-          {(compact ? suggestions.slice(0, 2) : suggestions).map((item) => <button key={item} type="button" disabled={busy} onClick={() => respond(item)}>{item}</button>)}
-        </div>
-      </div>
       <form className="chat-form" onSubmit={(event) => { event.preventDefault(); respond(query); }}>
         <input aria-label="Ask about KSCST funding" placeholder="Ask a question about colleges, projects, departments or funding..." value={query} onChange={(event) => setQuery(event.target.value)} />
         <button className={`voice-button ${listening ? "listening" : ""}`} type="button" aria-label={listening ? "Stop voice input" : "Voice input"} onClick={startVoiceInput}><Mic size={15} /></button>

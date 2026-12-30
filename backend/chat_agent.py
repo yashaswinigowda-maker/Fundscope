@@ -399,14 +399,25 @@ def analyze_yearly_trends(query: str) -> Dict[str, Any]:
 
 
 def analyze_department_funding(query: str) -> Dict[str, Any]:
-    from backend.analytics import DEPT_ALIASES
+    from backend.analytics import DEPT_ALIASES, _norm_text, query_college_funding
 
     frame, year_filters, series_filter = _filter_period(_project_records(), query)
+    college_name = None
+    col_res = query_college_funding(query)
+    if col_res.get("status") == "ok":
+        college_name = col_res["college_name"]
+        target_norm = _norm_text(college_name)
+        frame = frame[frame["college_name"].fillna("").apply(_norm_text) == target_norm]
+    elif col_res.get("status") == "ambiguous":
+        return _result(query, "analyze_department_funding", col_res["message"], success=False, verified=False)
+    elif col_res.get("status") == "no_match" and re.search(r"\b(institute|college|university)\b", query, re.I):
+        return _result(query, "analyze_department_funding", col_res["message"], success=False, verified=False)
+
     matched_departments = [
         code for code, aliases in DEPT_ALIASES.items()
         if any(re.search(rf"\b{re.escape(alias)}\b", query, re.I) for alias in aliases)
     ]
-    if matched_departments:
+    if matched_departments and not college_name:
         frame = frame[frame["department"].isin(matched_departments)]
     if frame.empty:
         return _result(query, "analyze_department_funding", NO_DATA_ANSWER, success=False, verified=False)
@@ -431,10 +442,12 @@ def analyze_department_funding(query: str) -> Dict[str, Any]:
         y_label="Sanctioned amount (INR)",
     )
     source_frame = frame[frame["department"].isin([row["department"] for row in rows])]
+    prefix = f"{college_name} — " if college_name else ""
     answer = (
-        f"Highest verified sanctioned funding by department: {leader['department']} "
-        f"({_format_inr(leader['sanctioned_total_inr'])}). Department totals use parsed sanctioned amounts only; "
-        f"{int(frame['sanctioned_amount'].isna().sum()):,} of {len(frame):,} filtered project records have no parsed amount."
+        f"{prefix}Highest verified sanctioned funding by department: {leader['department']} "
+        f"({_format_inr(leader['sanctioned_total_inr'])}). "
+        f"Total: {_format_inr(float(frame['sanctioned_amount'].dropna().sum()))} across {len(frame):,} projects "
+        f"({int(frame['sanctioned_amount'].isna().sum()):,} without parsed amount)."
     )
     return _result(
         query,
