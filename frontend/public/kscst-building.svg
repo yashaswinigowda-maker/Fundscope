@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 980 440">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#113c82"/><stop offset=".52" stop-color="#2876c8"/><stop offset="1" stop-color="#0b1c48"/>
+    </linearGradient>
+    <linearGradient id="glass" x1="0" y1="0" x2="0" y2="1">
+      <stop stop-color="#c1ddf8"/><stop offset="1" stop-color="#476f9e"/>
+    </linearGradient>
+    <linearGradient id="fade" x1="0" y1="0" x2="1" y2="0">
+      <stop stop-color="#050b2c"/><stop offset=".3" stop-color="#050b2c" stop-opacity=".08"/><stop offset="1" stop-color="#050b2c" stop-opacity="0"/>
+    </linearGradient>
+    <filter id="soft"><feGaussianBlur stdDeviation="18"/></filter>
+  </defs>
+  <rect width="980" height="440" fill="url(#sky)"/>
+  <ellipse cx="695" cy="376" rx="415" ry="80" fill="#30a9ff" opacity=".22" filter="url(#soft)"/>
+  <path d="M60 295 160 230 240 275 325 215 420 268 500 205 600 270 730 204 960 280V440H40Z" fill="#153d6c" opacity=".7"/>
+  <g transform="translate(250 76)">
+    <path d="M0 94 360 0 680 82V321H0Z" fill="#d8e6f4" stroke="#eff7ff" stroke-width="3"/>
+    <path d="m0 94 360-94v27L0 120Z" fill="#f3f7fc"/>
+    <path d="m360 0 320 82v28L360 27Z" fill="#b9cde0"/>
+    <path d="M29 119 346 43v234H29Z" fill="#b8cde0"/>
+    <path d="m370 45 282 73v159H370Z" fill="#aec5da"/>
+    <g fill="url(#glass)" stroke="#e9f4ff" stroke-width="5">
+      <path d="M49 138 92 128v48l-43 8Zm68-16 43-10v50l-43 10Zm68-17 43-10v51l-43 10Zm68-16 43-10v51l-43 10Zm68-16 7-2v51l-7 2Z"/>
+      <path d="M49 215 92 205v48l-43 8Zm68-16 43-10v50l-43 10Zm68-17 43-10v51l-43 10Zm68-16 43-10v51l-43 10Zm68-16 7-2v51l-7 2Z"/>
+      <path d="m391 66 44 11v48l-44-11Zm68 17 44 11v49l-44-12Zm68 17 44 11v49l-44-11Zm68 17 39 10v49l-39-10Zm-204 31 44 11v48l-44-11Zm68 17 44 11v49l-44-11Zm68 17 44 11v49l-44-11Zm68 17 39 10v49l-39-10Z"/>
+    </g>
+    <path d="M286 70h114v40H286Z" fill="#f5f8fc" stroke="#b9cde0" stroke-width="2"/>
+    <text x="343" y="87" text-anchor="middle" fill="#18375e" font-family="Arial,sans-serif" font-size="16" font-weight="700">KSCST</text>
+    <text x="343" y="101" text-anchor="middle" fill="#18375e" font-family="Arial,sans-serif" font-size="7" font-weight="700">KARNATAKA STATE COUNCIL FOR SCIENCE AND TECHNOLOGY</text>
+    <path d="M8 321h670" stroke="#e5eff9" stroke-width="9"/>
+  </g>
+  <g fill="#071c3b" opacity=".9">
+    <path d="M300 370h28v-68h-28zm-13 0h54l-9-13h-37zM440 385h33v-86h-33zm-14 0h61l-10-14h-42zM870 370h23v-58h-23zm-10 0h43l-8-12h-27z"/>
+  </g>
+  <g fill="#144f5a" opacity=".9">
+    <circle cx="290" cy="332" r="38"/><circle cx="320" cy="319" r="47"/><circle cx="361" cy="341" r="31"/>
+    <circle cx="828" cy="338" r="40"/><circle cx="865" cy="319" r="48"/><circle cx="905" cy="341" r="36"/>
+  </g>
+  <rect width="980" height="440" fill="url(#fade)"/>
+</svg>

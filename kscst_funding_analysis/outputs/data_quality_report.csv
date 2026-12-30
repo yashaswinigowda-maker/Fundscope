@@ -1,0 +1,9 @@
+metric,value,notes
+Total Extracted Project References,11194,Across 13 official KSCST SPP PDFs (40S–49S)
+Duplicate Project Refs Within Series,22,Retained with is_duplicate_in_series=True flag
+Verified Sanctioned Amount Rows,3130,Parsed directly from PDFs
+Missing Sanctioned Amount Rows,8064,Kept as NULL/Not Available; never invented
+Missing Released Amount Rows,11194,Kept strictly separate from sanctioned amounts
+Records from 40S–42S (No Payment History),1829,Historical payment records unavailable in source PDFs
+Unmapped College Name Rows,1202,Marked Not Available
+Unmapped District Rows,1816,Marked Not Available

@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="240" viewBox="0 0 400 240" role="img" aria-labelledby="title description">
+  <title id="title">KSCST Karnataka</title>
+  <desc id="description">A stylized Karnataka science council emblem for FundScope.</desc>
+  <defs>
+    <linearGradient id="background" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0b1f44"/>
+      <stop offset="1" stop-color="#123d78"/>
+    </linearGradient>
+    <linearGradient id="glow" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#67e8f9"/>
+      <stop offset="1" stop-color="#34d399"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="400" height="240" rx="24" fill="url(#background)" stroke="#22d3ee" stroke-opacity=".55"/>
+  <path d="M36 177h328" stroke="#67e8f9" stroke-opacity=".18"/>
+  <circle cx="200" cy="86" r="53" fill="#09152d" stroke="#22d3ee" stroke-width="5"/>
+  <circle cx="200" cy="86" r="39" fill="none" stroke="#67e8f9" stroke-width="2" stroke-dasharray="7 7"/>
+
+  <g fill="none" stroke="url(#glow)" stroke-width="7" stroke-linecap="round" stroke-linejoin="round">
+    <circle cx="200" cy="86" r="10" fill="#22d3ee" stroke="none"/>
+    <path d="M200 76V46M190 86h-32M210 86h32M200 96v30"/>
+  </g>
+  <circle cx="168" cy="86" r="6" fill="#34d399"/>
+  <circle cx="232" cy="86" r="6" fill="#34d399"/>
+  <circle cx="200" cy="46" r="6" fill="#67e8f9"/>
+  <circle cx="200" cy="126" r="6" fill="#67e8f9"/>
+
+  <text x="200" y="174" text-anchor="middle" fill="#67e8f9" font-family="Arial, Helvetica, sans-serif" font-size="38" font-weight="700" letter-spacing="2">KSCST</text>
+  <text x="200" y="207" text-anchor="middle" fill="#a7f3d0" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" letter-spacing="5">KARNATAKA</text>
+</svg>

@@ -1,0 +1,2960 @@
+{
+  "overview": {
+    "projects": 11189,
+    "colleges": 392,
+    "totalSanctioned": 49460550.0,
+    "sanctionedPresent": 9669,
+    "totalReleased": 18464800.0,
+    "releasedSeries": [
+      "43S",
+      "45S",
+      "46S",
+      "47S",
+      "48S"
+    ],
+    "sanctionedCoveragePercent": 86.4,
+    "releasedSeriesCoveragePercent": 50.0,
+    "projectGrowthFromFirstSeriesPercent": 165.3,
+    "collegeSeriesChangeFromFirstSeriesPercent": -32.1
+  },
+  "quality": {
+    "sanctionedPresent": 9669,
+    "sanctionedMissing": 1520,
+    "duplicates": 6
+  },
+  "series": [
+    {
+      "series": "40S",
+      "year": "2016-17",
+      "projects": 539,
+      "sanctioned": 3071000.0,
+      "sanctionedPresent": 538,
+      "released": null,
+      "colleges": 131
+    },
+    {
+      "series": "41S",
+      "year": "2017-18",
+      "projects": 591,
+      "sanctioned": 3357000.0,
+      "sanctionedPresent": 591,
+      "released": null,
+      "colleges": 37
+    },
+    {
+      "series": "42S",
+      "year": "2018-19",
+      "projects": 694,
+      "sanctioned": 4721000.0,
+      "sanctionedPresent": 693,
+      "released": null,
+      "colleges": 112
+    },
+    {
+      "series": "43S",
+      "year": "2019-20",
+      "projects": 998,
+      "sanctioned": 4153000.0,
+      "sanctionedPresent": 842,
+      "released": 3197250.0,
+      "colleges": 147
+    },
+    {
+      "series": "44S",
+      "year": "2020-21",
+      "projects": 1189,
+      "sanctioned": 5530000.0,
+      "sanctionedPresent": 993,
+      "released": null,
+      "colleges": 149
+    },
+    {
+      "series": "45S",
+      "year": "2021-22",
+      "projects": 1153,
+      "sanctioned": 8000.0,
+      "sanctionedPresent": 1,
+      "released": 7000.0,
+      "colleges": 143
+    },
+    {
+      "series": "46S",
+      "year": "2022-23",
+      "projects": 1404,
+      "sanctioned": 7034000.0,
+      "sanctionedPresent": 1403,
+      "released": 4956000.0,
+      "colleges": 79
+    },
+    {
+      "series": "47S",
+      "year": "2023-24",
+      "projects": 1488,
+      "sanctioned": 7483050.0,
+      "sanctionedPresent": 1485,
+      "released": 5109550.0,
+      "colleges": 100
+    },
+    {
+      "series": "48S",
+      "year": "2024-25",
+      "projects": 1703,
+      "sanctioned": 7627000.0,
+      "sanctionedPresent": 1695,
+      "released": 5195000.0,
+      "colleges": 89
+    },
+    {
+      "series": "49S",
+      "year": "2025-26",
+      "projects": 1430,
+      "sanctioned": 6476500.0,
+      "sanctionedPresent": 1428,
+      "released": null,
+      "colleges": 89
+    }
+  ],
+  "topColleges": [
+    {
+      "name": "LINGARAJAPPA ENGINEERING COLLEGE, BIDAR",
+      "district": "Bidar",
+      "projects": 834,
+      "sanctioned": 3640000.0,
+      "sanctionedPresent": 824,
+      "shortName": "LINGARAJAPPA ENGINEERING COLLEGE, BIDAR"
+    },
+    {
+      "name": "KRISTU JAYANTI (DEEMED TO BE UNIVERSITY), BENGALURU",
+      "district": "Bengaluru",
+      "projects": 740,
+      "sanctioned": 3354000.0,
+      "sanctionedPresent": 739,
+      "shortName": "KRISTU JAYANTI (DEEMED TO BE UNIVERSITY), BENGALURU"
+    },
+    {
+      "name": "MOODLAKATTE INSTITUTE OF TECHNOLOGY, UDUPI",
+      "district": "Udupi",
+      "projects": 615,
+      "sanctioned": 3067300.0,
+      "sanctionedPresent": 611,
+      "shortName": "MOODLAKATTE INSTITUTE OF TECHNOLOGY, UDUPI"
+    },
+    {
+      "name": "DAYANANDA SAGAR COLLEGE OF ENGINEERING, BENGALURU",
+      "district": "Bengaluru",
+      "projects": 300,
+      "sanctioned": 1222500.0,
+      "sanctionedPresent": 243,
+      "shortName": "DAYANANDA SAGAR COLLEGE OF ENGINEERING, BENGALURU"
+    },
+    {
+      "name": "MANGALORE INSTITUTE OF TECHNOLOGY AND ENGINEERING, MOODBIDRI",
+      "district": "Dakshina Kannada",
+      "projects": 153,
+      "sanctioned": 698500.0,
+      "sanctionedPresent": 123,
+      "shortName": "MANGALORE INSTITUTE OF TECHNOLOGY AND ENGINEERING, MOODBIDRI"
+    }
+  ],
+  "colleges": [
+    {
+      "name": "LINGARAJAPPA ENGINEERING COLLEGE, BIDAR",
+      "district": "Bidar",
+      "projects": 834,
+      "sanctioned": 3640000.0,
+      "sanctionedPresent": 824
+    },
+    {
+      "name": "KRISTU JAYANTI (DEEMED TO BE UNIVERSITY), BENGALURU",
+      "district": "Bengaluru",
+      "projects": 740,
+      "sanctioned": 3354000.0,
+      "sanctionedPresent": 739
+    },
+    {
+      "name": "MOODLAKATTE INSTITUTE OF TECHNOLOGY, UDUPI",
+      "district": "Udupi",
+      "projects": 615,
+      "sanctioned": 3067300.0,
+      "sanctionedPresent": 611
+    },
+    {
+      "name": "DAYANANDA SAGAR COLLEGE OF ENGINEERING, BENGALURU",
+      "district": "Bengaluru",
+      "projects": 300,
+      "sanctioned": 1222500.0,
+      "sanctionedPresent": 243
+    },
+    {
+      "name": "NEW HORIZON COLLEGE OF ENGINEERING, BENGALURU",
+      "district": "Bengaluru",
+      "projects": 183,
+      "sanctioned": 595000.0,
+      "sanctionedPresent": 115
+    },
+    {
+      "name": "MANGALORE INSTITUTE OF TECHNOLOGY AND ENGINEERING, MOODBIDRI",
+      "district": "Dakshina Kannada",
+      "projects": 153,
+      "sanctioned": 698500.0,
+      "sanctionedPresent": 123
+    },
+    {
+      "name": "DON BOSCO INSTITUTE OF TECHNOLOGY, BENGALURU",
+      "district": "Bengaluru",
+      "projects": 136,
+      "sanctioned": 540500.0,
+      "sanctionedPresent": 108
+    },
+    {
+      "name": "G.M. INSTITUTE OF TECHNOLOGY, DAVANAGERE",
+      "district": "Davanagere",
+      "projects": 125,
+      "sanctioned": 488500.0,
+      "sanctionedPresent": 97
+    },
+    {
+      "name": "BANGALORE INSTITUTE OF TECHNOLOGY, BENGALURU",
+      "district": "Bengaluru",
+      "projects": 124,
+      "sanctioned": 515500.0,
+      "sanctionedPresent": 111
+    },
+    {
+      "name": "K.L.E. COLLEGE OF ENGINEERING AND TECHNOLOGY, CHIKKODI",
+      "district": "Belagavi",
+      "projects": 112,
+      "sanctioned": 470500.0,
+      "sanctionedPresent": 95
+    },
+    {
+      "name": "SAHYADRI COLLEGE OF ENGINEERING AND MANAGEMENT, MANGALURU",
+      "district": "Dakshina Kannada",
+      "projects": 112,
+      "sanctioned": 419500.0,
+      "sanctionedPresent": 80
+    },
+    {
+      "name": "B.G.S. INSTITUTE OF TECHNOLOGY, MANDYA",
+      "district": "Mandya",
+      "projects": 109,
+      "sanctioned": 435000.0,
+      "sanctionedPresent": 86
+    },
+    {
+      "name": "JYOTHY INSTITUTE OF TECHNOLOGY, BENGALURU",
+      "district": "Bengaluru",
+      "projects": 104,
+      "sanctioned": 389000.0,
+      "sanctionedPresent": 81
+    },
+    {
+      "name": "EAST WEST INSTITUTE OF TECHNOLOGY, BENGALURU",
+      "district": "Bengaluru",
+      "projects": 100,
+      "sanctioned": 409000.0,
+      "sanctionedPresent": 91
+    },
+    {
+      "name": "GURU NANAK DEV ENGINEERING COLLEGE, BIDAR",
+      "district": "Bidar",
+      "projects": 99,
+      "sanctioned": 450000.0,
+      "sanctionedPresent": 88
+    },
+    {
+      "name": "SRI VENKATESHWARA COLLEGE OF ENGINEERING, BENGALURU",
+      "district": "Bengaluru",
+      "projects": 95,
+      "sanctioned": 452500.0,
+      "sanctionedPresent": 78
+    },
+    {
+      "name": "ALVA'S INSTITUTE OF ENGINEERING AND TECHNOLOGY, MOODBIDRI",
+      "district": "Dakshina Kannada",
+      "projects": 85,
+      "sanctioned": 409500.0,
+      "sanctionedPresent": 76
+    },
+    {
+      "name": "GLOBAL ACADEMY OF TECHNOLOGY, BENGALURU",
+      "district": "Bengaluru",
+      "projects": 83,
+      "sanctioned": 350000.0,
+      "sanctionedPresent": 75
+    },
+    {
+      "name": "VIDYAVARDHAKA COLLEGE OF ENGINEERING, MYSURU",
+      "district": "Mysuru",
+      "projects": 83,
+      "sanctioned": 335000.0,
+      "sanctionedPresent": 62
+    },
+    {
+      "name": "SECAB INSTITUTE OF ENGINEERING AND TECHNOLOGY, VIJAYAPURA",
+      "district": "Vijayapura",
+      "projects": 80,
+      "sanctioned": 297500.0,
+      "sanctionedPresent": 57
+    },
+    {
+      "name": "ATRIA INSTITUTE OF TECHNOLOGY, BENGALURU",
+      "district": "Bengaluru",
+      "projects": 77,
+      "sanctioned": 306000.0,
+      "sanctionedPresent": 68
+    },
+    {
+      "name": "SRINIVAS INSTITUTE OF TECHNOLOGY, MANGALURU",
+      "district": "Dakshina Kannada",
+      "projects": 74,
+      "sanctioned": 334000.0,
+      "sanctionedPresent": 54
+    },
+    {
+      "name": "BAPUJI INSTITUTE OF ENGINEERING AND TECHNOLOGY, DAVANAGERE",
+      "district": "Davanagere",
+      "projects": 73,
+      "sanctioned": 255500.0,
+      "sanctionedPresent": 48
+    },
+    {
+      "name": "SIDDAGANGA INSTITUTE OF TECHNOLOGY, TUMAKURU",
+      "district": "Tumakuru",
+      "projects": 72,
+      "sanctioned": 334500.0,
+      "sanctionedPresent": 58
+    },
+    {
+      "name": "K.L.E. INSTITUTE OF TECHNOLOGY, HUBBALLI",
+      "district": "Dharwad",
+      "projects": 71,
+      "sanctioned": 293500.0,
+      "sanctionedPresent": 54
+    },
+    {
+      "name": "JAIN COLLEGE OF ENGINEERING AND TECHNOLOGY, HUBBALLI",
+      "district": "Dharwad",
+      "projects": 70,
+      "sanctioned": 219000.0,
+      "sanctionedPresent": 47
+    },
+    {
+      "name": "GARDEN CITY UNIVERSITY, BENGALURU",
+      "district": "Bengaluru",
+      "projects": 69,
+      "sanctioned": 321500.0,
+      "sanctionedPresent": 65
+    },
+    {
+      "name": "A.C.S. COLLEGE OF ENGINEERING, BENGALURU",
+      "district": "Bengaluru",
+      "projects": 68,
+      "sanctioned": 305500.0,
+      "sanctionedPresent": 56
+    },
+    {
+      "name": "JAWAHARLAL NEHRU NEW COLLEGE OF ENGINEERING, SHIVAMOGGA",
+      "district": "Shivamogga",
+      "projects": 67,
+      "sanctioned": 246500.0,
+      "sanctionedPresent": 52
+    },
+    {
+      "name": "S.J.C. INSTITUTE OF TECHNOLOGY, CHIKKABALLAPURA",
+      "district": "Chikkaballapura",
+      "projects": 67,
+      "sanctioned": 215500.0,
+      "sanctionedPresent": 46
+    },
+    {
+      "name": "DAYANANDA SAGAR ACADEMY OF TECHNOLOGY AND MANAGEMENT, BENGALURU",
+      "district": "Bengaluru",
+      "projects": 66,
+      "sanctioned": 267000.0,
+      "sanctionedPresent": 60
+    },
+    {
+      "name": "S.G. BALEKUNDRI INSTITUTE OF TECHNOLOGY, BELAGAAVI",
+      "district": "Other / Unmapped",
+      "projects": 61,
+      "sanctioned": 159000.0,
+      "sanctionedPresent": 31
+    },
+    {
+      "name": "K.S. INSTITUTE OF TECHNOLOGY, BENGALURU",
+      "district": "Bengaluru",
+      "projects": 57,
+      "sanctioned": 237000.0,
+      "sanctionedPresent": 47
+    },
+    {
+      "name": "THE OXFORD COLLEGE OF ENGINEERING, BENGALURU",
+      "district": "Bengaluru",
+      "projects": 57,
+      "sanctioned": 237000.0,
+      "sanctionedPresent": 40
+    },
+    {
+      "name": "RAO BAHADUR Y. MAHABALESWARAPPA ENGINEERING COLLEGE, BALLARI",
+      "district": "Ballari",
+      "projects": 56,
+      "sanctioned": 276500.0,
+      "sanctionedPresent": 54
+    },
+    {
+      "name": "G.S.S.S. INSTITUTE OF ENGINEERING AND TECHNOLOGY FOR WOMEN, MYSURU",
+      "district": "Mysuru",
+      "projects": 55,
+      "sanctioned": 228000.0,
+      "sanctionedPresent": 50
+    },
+    {
+      "name": "CHANNABASAVESHWARA INSTITUTE OF TECHNOLOGY, TUMAKURU",
+      "district": "Tumakuru",
+      "projects": 53,
+      "sanctioned": 242750.0,
+      "sanctionedPresent": 46
+    },
+    {
+      "name": "H.K.B.K. COLLEGE OF ENGINEERING, BENGALURU",
+      "district": "Bengaluru",
+      "projects": 53,
+      "sanctioned": 231000.0,
+      "sanctionedPresent": 46
+    },
+    {
+      "name": "K.S. SCHOOL OF ENGINEERING AND MANAGEMENT, BENGALURU",
+      "district": "Bengaluru",
+      "projects": 53,
+      "sanctioned": 209000.0,
+      "sanctionedPresent": 44
+    },
+    {
+      "name": "P.D.A. COLLEGE OF ENGINEERING, KALABURAGI",
+      "district": "Kalaburagi",
+      "projects": 53,
+      "sanctioned": 200000.0,
+      "sanctionedPresent": 38
+    },
+    {
+      "name": "A.M.C. ENGINEERING COLLEGE, BENGALURU",
+      "district": "Bengaluru",
+      "projects": 52,
+      "sanctioned": 225500.0,
+      "sanctionedPresent": 46
+    },
+    {
+      "name": "CANARA ENGINEERING COLLEGE, MANGALURU",
+      "district": "Dakshina Kannada",
+      "projects": 51,
+      "sanctioned": 246500.0,
+      "sanctionedPresent": 50
+    },
+    {
+      "name": "G. MADEGOWDA INSTITUTE OF TECHNOLOGY, MADDUR",
+      "district": "Other / Unmapped",
+      "projects": 51,
+      "sanctioned": 207000.0,
+      "sanctionedPresent": 41
+    },
+    {
+      "name": "K.L.S. GOGTE INSTITUTE OF TECHNOLOGY, UDYAMBAG, BELAGAAVI",
+      "district": "Other / Unmapped",
+      "projects": 51,
+      "sanctioned": 161000.0,
+      "sanctionedPresent": 34
+    },
+    {
+      "name": "NITTE MEENAKSHI INSTITUTE OF TECHNOLOGY, BENGALURU",
+      "district": "Bengaluru",
+      "projects": 51,
+      "sanctioned": 246000.0,
+      "sanctionedPresent": 43
+    },
+    {
+      "name": "SAI VIDYA INSTITUTE OF TECHNOLOGY, BENGALURU",
+      "district": "Bengaluru",
+      "projects": 51,
+      "sanctioned": 201000.0,
+      "sanctionedPresent": 43
+    },
+    {
+      "name": "ADICHUNCHANAGIRI INSTITUTE OF TECHNOLOGY, CHIKKAMAGALURU",
+      "district": "Chikkamagaluru",
+      "projects": 50,
+      "sanctioned": 188000.0,
+      "sanctionedPresent": 41
+    },
+    {
+      "name": "J.S.S. SCIENCE AND TECHNOLOGY UNIVERSITY, MYSURU",
+      "district": "Mysuru",
+      "projects": 50,
+      "sanctioned": 227500.0,
+      "sanctionedPresent": 46
+    },
+    {
+      "name": "VIDYA VIKAS INSTITUTE OF ENGINEERING AND TECHNOLOGY, MYSURU",
+      "district": "Mysuru",
+      "projects": 49,
+      "sanctioned": 243500.0,
+      "sanctionedPresent": 46
+    },
+    {
+      "name": "A.J. INSTITUTE OF ENGINEERING AND TECHNOLOGY, MANGALURU",
+      "district": "Dakshina Kannada",
+      "projects": 47,
+      "sanctioned": 145500.0,
+      "sanctionedPresent": 34
+    },
+    {
+      "name": "HIRASUGAR INSTIUTE OF TECHNOLOGY, BELAGAAVI",
+      "district": "Other / Unmapped",
+      "projects": 47,
+      "sanctioned": 158500.0,
+      "sanctionedPresent": 32
+    },
+    {
+      "name": "JAIN INSTITUTE OF TECHNOLOGY, DAVANAGERE",
+      "district": "Davanagere",
+      "projects": 47,
+      "sanctioned": 141000.0,
+      "sanctionedPresent": 33
+    },
+    {
+      "name": "KARAVALI INSTITUTE OF TECHNOLOGY, MANGALURU",
+      "district": "Dakshina Kannada",
+      "projects": 47,
+      "sanctioned": 175000.0,
+      "sanctionedPresent": 30
+    },
+    {
+      "name": "P.E.S. INSTITUTE OF TECHNOLOGY AND MANAGEMENT, SHIVAMOGGA",
+      "district": "Shivamogga",
+      "projects": 47,
+      "sanctioned": 167500.0,
+      "sanctionedPresent": 35
+    },
+    {
+      "name": "B.V.V. SANGHA'S BASAVESHWAR ENGINEERING COLLEGE, BAGALKOT",
+      "district": "Bagalkot",
+      "projects": 46,
+      "sanctioned": 159500.0,
+      "sanctionedPresent": 31
+    },
+    {
+      "name": "C.M.R. INSTITUTE OF TECHNOLOGY, BENGALURU",
+      "district": "Bengaluru",
+      "projects": 44,
+      "sanctioned": 160000.0,
+      "sanctionedPresent": 35
+    },
+    {
+      "name": "JAIN COLLEGE OF ENGINEERING, BELAGAAVI",
+      "district": "Other / Unmapped",
+      "projects": 44,
+      "sanctioned": 173000.0,
+      "sanctionedPresent": 38
+    },
+    {
+      "name": "B.M.S. INSTITUTE OF TECHNOLOGY AND MANAGEMENT, YELAHANKA, BENGALURU",
+      "district": "Bengaluru",
+      "projects": 43,
+      "sanctioned": 194500.0,
+      "sanctionedPresent": 42
+    },
+    {
+      "name": "A.T.M.E. COLLEGE OF ENGINEERING, MYSURU",
+      "district": "Mysuru",
+      "projects": 42,
+      "sanctioned": 150000.0,
+      "sanctionedPresent": 29
+    },
+    {
+      "name": "B.M.S. COLLEGE OF ENGINEERING, BULL TEMPLE ROAD, BENGALURU",
+      "district": "Bengaluru",
+      "projects": 42,
+      "sanctioned": 173500.0,
+      "sanctionedPresent": 34
+    },
+    {
+      "name": "S.G. BALEKUNDRI INSTITUTE OF TECHNOLOGY, BELAGAVI",
+      "district": "Belagavi",
+      "projects": 42,
+      "sanctioned": 242500.0,
+      "sanctionedPresent": 42
+    },
+    {
+      "name": "V.S.M. INSTITUTE OF TECHNOLOGY, NIPPANI",
+      "district": "Belagavi",
+      "projects": 42,
+      "sanctioned": 228500.0,
+      "sanctionedPresent": 37
+    },
+    {
+      "name": "SAPTHAGIRI COLLEGE OF ENGINEERING, BENGALURU",
+      "district": "Bengaluru",
+      "projects": 41,
+      "sanctioned": 180500.0,
+      "sanctionedPresent": 32
+    },
+    {
+      "name": "SHRI MADHWA VADIRAJA INSTITUTE OF TECHNOLOGY AND MANAGEMENT, UDUPI",
+      "district": "Udupi",
+      "projects": 41,
+      "sanctioned": 124000.0,
+      "sanctionedPresent": 22
+    },
+    {
+      "name": "ACHARYA INSTITUTE OF TECHNOLOGY, BENGALURU",
+      "district": "Bengaluru",
+      "projects": 40,
+      "sanctioned": 195000.0,
+      "sanctionedPresent": 34
+    },
+    {
+      "name": "N.M.A.M. INSTITUTE OF TECHNOLOGY, NITTE",
+      "district": "Udupi",
+      "projects": 40,
+      "sanctioned": 156000.0,
+      "sanctionedPresent": 28
+    },
+    {
+      "name": "S.D.M. INSTITUTE OF TECHNOLOGY, UJIRE",
+      "district": "Other / Unmapped",
+      "projects": 40,
+      "sanctioned": 166000.0,
+      "sanctionedPresent": 31
+    },
+    {
+      "name": "BAPUJI INSTITUTE OF ENGINEERING AND TECHNOLOGY, DAVANGERE",
+      "district": "Davanagere",
+      "projects": 39,
+      "sanctioned": 236000.0,
+      "sanctionedPresent": 37
+    },
+    {
+      "name": "SRI SIDDHARTHA INSTITUTE OF TECHNOLOGY, TUMAKURU",
+      "district": "Tumakuru",
+      "projects": 39,
+      "sanctioned": 144000.0,
+      "sanctionedPresent": 26
+    },
+    {
+      "name": "ANGADI INSTITUTE OF TECHNOLOGY AND MANAGEMENT, BELAGAAVI",
+      "district": "Other / Unmapped",
+      "projects": 38,
+      "sanctioned": 92000.0,
+      "sanctionedPresent": 21
+    },
+    {
+      "name": "SAMBHRAM INSTITUTE OF TECHNOLOGY, BENGALURU",
+      "district": "Bengaluru",
+      "projects": 38,
+      "sanctioned": 126000.0,
+      "sanctionedPresent": 26
+    },
+    {
+      "name": "THE NATIONAL INSTITUTE OF ENGINEERING, MYSURU",
+      "district": "Mysuru",
+      "projects": 38,
+      "sanctioned": 181500.0,
+      "sanctionedPresent": 31
+    },
+    {
+      "name": "INDIAN ACADEMY DEGREE COLLEGE (AUTONOMOUS), BENGALURU",
+      "district": "Bengaluru",
+      "projects": 37,
+      "sanctioned": 198500.0,
+      "sanctionedPresent": 35
+    },
+    {
+      "name": "SAHYADRI COLLEGE OF ENGINEERING AND MANAGEMENT , MANGALURU",
+      "district": "Dakshina Kannada",
+      "projects": 37,
+      "sanctioned": 128000.0,
+      "sanctionedPresent": 28
+    },
+    {
+      "name": "RAMAIAH INSTITUTE OF TECHNOLOGY, BENGALURU",
+      "district": "Bengaluru",
+      "projects": 36,
+      "sanctioned": 131000.0,
+      "sanctionedPresent": 24
+    },
+    {
+      "name": "SHRIDEVI INSTITUTE OF ENGINEERING AND TECHNOLOGY, TUMAKURU",
+      "district": "Tumakuru",
+      "projects": 35,
+      "sanctioned": 181500.0,
+      "sanctionedPresent": 34
+    },
+    {
+      "name": "SRINIVAS UNIVERSITY COLLEGE OF ENGINEERING AND TECHNOLOGY, MANGALURU",
+      "district": "Dakshina Kannada",
+      "projects": 35,
+      "sanctioned": 188000.0,
+      "sanctionedPresent": 32
+    },
+    {
+      "name": "B.L.D.E.A'S V.P DR P.G.HALAKATTI COLLEGE OF ENGINEERING AND TECHNOLOGY, VIJAYAPURA",
+      "district": "Vijayapura",
+      "projects": 34,
+      "sanctioned": 97000.0,
+      "sanctionedPresent": 21
+    },
+    {
+      "name": "RAJARAJESWARI COLLEGE OF ENGINEERING, BENGALURU",
+      "district": "Bengaluru",
+      "projects": 34,
+      "sanctioned": 123500.0,
+      "sanctionedPresent": 24
+    },
+    {
+      "name": "YENEPOYA INSTITUTE OF TECHNOLOGY, MOODBIDRI, MANGALURU",
+      "district": "Dakshina Kannada",
+      "projects": 34,
+      "sanctioned": 133500.0,
+      "sanctionedPresent": 21
+    },
+    {
+      "name": "EAST POINT COLLEGE OF ENGINEERING AND TECHNOLOGY, BENGALURU",
+      "district": "Bengaluru",
+      "projects": 33,
+      "sanctioned": 121500.0,
+      "sanctionedPresent": 28
+    },
+    {
+      "name": "M.V.J. COLLEGE OF ENGINEERING, BENGALURU",
+      "district": "Bengaluru",
+      "projects": 33,
+      "sanctioned": 145000.0,
+      "sanctionedPresent": 27
+    },
+    {
+      "name": "MALNAD COLLEGE OF ENGINEERING, HASSAN",
+      "district": "Hassan",
+      "projects": 33,
+      "sanctioned": 147000.0,
+      "sanctionedPresent": 27
+    },
+    {
+      "name": "TONTADARYA COLLEGE OF ENGINEERING, GADAG",
+      "district": "Gadag",
+      "projects": 33,
+      "sanctioned": 136000.0,
+      "sanctionedPresent": 23
+    },
+    {
+      "name": "BANGALORE TECHNOLOGICAL INSTITUTE, BENGALURU",
+      "district": "Bengaluru",
+      "projects": 32,
+      "sanctioned": 148500.0,
+      "sanctionedPresent": 27
+    },
+    {
+      "name": "SIR M. VISVESVARAYA INSTITUTE OF TECHNOLOGY, BENGALURU",
+      "district": "Bengaluru",
+      "projects": 32,
+      "sanctioned": 169500.0,
+      "sanctionedPresent": 31
+    },
+    {
+      "name": "SMT. KAMALA AND SRI VENKAPPA M. AGADI COLLEGE OF ENGINEERING AND TECHNOLOGY, GADAG",
+      "district": "Gadag",
+      "projects": 32,
+      "sanctioned": 112000.0,
+      "sanctionedPresent": 21
+    },
+    {
+      "name": "SRI SAIRAM COLLEGE OF ENGINEERING, BENGALURU",
+      "district": "Bengaluru",
+      "projects": 32,
+      "sanctioned": 111500.0,
+      "sanctionedPresent": 22
+    },
+    {
+      "name": "VIVEKANANDA COLLEGE OF ENGINEERING AND TECHNOLOGY, PUTTUR, DAKSHINA KANNADA",
+      "district": "Dakshina Kannada",
+      "projects": 32,
+      "sanctioned": 113500.0,
+      "sanctionedPresent": 21
+    },
+    {
+      "name": "VEMANA INSTITUTE OF TECHNOLOGY, BENGALURU",
+      "district": "Bengaluru",
+      "projects": 31,
+      "sanctioned": 147000.0,
+      "sanctionedPresent": 25
+    },
+    {
+      "name": "ANGADI INSTITTUTE OF TECHNOLOGY AND MANAGEMENT, BELAGAAVI",
+      "district": "Other / Unmapped",
+      "projects": 30,
+      "sanctioned": 115000.0,
+      "sanctionedPresent": 30
+    },
+    {
+      "name": "K.L.E'S K.L.E. COLLEGE OF ENGINEERING AND TECHNOLOGY, CHIKKODI",
+      "district": "Belagavi",
+      "projects": 30,
+      "sanctioned": 53500.0,
+      "sanctionedPresent": 14
+    },
+    {
+      "name": "K.L.S. VISHWANATHRAO DESHPANDE INSTITUTE OF TECHNOLOGY, HALIYAL, UTTARA KANNADA",
+      "district": "Uttara Kannada",
+      "projects": 30,
+      "sanctioned": 101000.0,
+      "sanctionedPresent": 22
+    },
+    {
+      "name": "S.J.B. INSTITUTE OF TECHNOLOGY, BENGALURU",
+      "district": "Bengaluru",
+      "projects": 30,
+      "sanctioned": 110000.0,
+      "sanctionedPresent": 22
+    },
+    {
+      "name": "B.N.M. INSTITUTE OF TECHNOLOGY, BENGALURU",
+      "district": "Bengaluru",
+      "projects": 29,
+      "sanctioned": 139000.0,
+      "sanctionedPresent": 28
+    },
+    {
+      "name": "COORG INSTITUTE OF TECHNOLOGY, KODAGU",
+      "district": "Kodagu",
+      "projects": 29,
+      "sanctioned": 96500.0,
+      "sanctionedPresent": 19
+    },
+    {
+      "name": "MAHARAJA INSTITUTE OF TECHNOLOGY, MYSURU",
+      "district": "Mysuru",
+      "projects": 29,
+      "sanctioned": 116500.0,
+      "sanctionedPresent": 23
+    },
+    {
+      "name": "R.R. INSTITUTE OF TECHNOLOGY, BENGALURU",
+      "district": "Bengaluru",
+      "projects": 29,
+      "sanctioned": 136000.0,
+      "sanctionedPresent": 23
+    },
+    {
+      "name": "AKSHAYA INSTITUTE OF TECHNOLOGY, TUMAKURU",
+      "district": "Tumakuru",
+      "projects": 28,
+      "sanctioned": 127000.0,
+      "sanctionedPresent": 26
+    },
+    {
+      "name": "BALLARI INSTITUTE OF TECHNOLOGY AND MANAGEMENT, BALLARI",
+      "district": "Ballari",
+      "projects": 27,
+      "sanctioned": 107500.0,
+      "sanctionedPresent": 23
+    },
+    {
+      "name": "VIVEKANANDA COLLEGE OF ENGINEERING AND TECHNOLOGY, PUTTUR",
+      "district": "Dakshina Kannada",
+      "projects": 27,
+      "sanctioned": 144500.0,
+      "sanctionedPresent": 25
+    },
+    {
+      "name": "CAMBRIDGE INSTITUTE OF TECHNOLOGY, BENGALURU",
+      "district": "Bengaluru",
+      "projects": 26,
+      "sanctioned": 120500.0,
+      "sanctionedPresent": 22
+    },
+    {
+      "name": "CITY ENGINEERING COLLEGE, BENGALURU",
+      "district": "Bengaluru",
+      "projects": 26,
+      "sanctioned": 138000.0,
+      "sanctionedPresent": 24
+    },
+    {
+      "name": "INDIAN ACADEMY DEGREE COLLEGE- AUTONOMOUS, BENGALURU",
+      "district": "Bengaluru",
+      "projects": 26,
+      "sanctioned": 137500.0,
+      "sanctionedPresent": 26
+    },
+    {
+      "name": "NAGARJUNA COLLEGE OF ENGINEERING AND TECHNOLOGY, BENGALURU",
+      "district": "Bengaluru",
+      "projects": 26,
+      "sanctioned": 94500.0,
+      "sanctionedPresent": 20
+    },
+    {
+      "name": "REVA BUSINESS SCHOOL, REVA UNIVERSITY, BENGALURU",
+      "district": "Bengaluru",
+      "projects": 26,
+      "sanctioned": null,
+      "sanctionedPresent": 0
+    },
+    {
+      "name": "S.D.M. COLLEGE OF ENGINEERING AND TECHNOLOGY, DHARWAD",
+      "district": "Dharwad",
+      "projects": 26,
+      "sanctioned": 106000.0,
+      "sanctionedPresent": 20
+    },
+    {
+      "name": "BEARYS INSTITUTE OF TECHNOLOGY, MANGALURU",
+      "district": "Dakshina Kannada",
+      "projects": 25,
+      "sanctioned": 87500.0,
+      "sanctionedPresent": 17
+    },
+    {
+      "name": "JAWAHARLAL NEHRU NATIONAL COLLEGE OF ENGINEERING, SHIVAMOGGA",
+      "district": "Shivamogga",
+      "projects": 25,
+      "sanctioned": 147000.0,
+      "sanctionedPresent": 25
+    },
+    {
+      "name": "M.S. RAMAIAH INSTITUTE OF TECHNOLOGY, BENGALURU",
+      "district": "Bengaluru",
+      "projects": 25,
+      "sanctioned": 133000.0,
+      "sanctionedPresent": 24
+    },
+    {
+      "name": "YENEPOYA INSTITUTE OF TECHNOLOGY, MOODBIDRI",
+      "district": "Dakshina Kannada",
+      "projects": 25,
+      "sanctioned": 130000.0,
+      "sanctionedPresent": 24
+    },
+    {
+      "name": "BILURU GURUBASAVA MAHASWAMIJI INISTITURE OF TECHNOLOGY, MUDHOL, BAGALKOT",
+      "district": "Bagalkot",
+      "projects": 24,
+      "sanctioned": 74000.0,
+      "sanctionedPresent": 16
+    },
+    {
+      "name": "HIRASUGAR INSTITUTE OF TECHNOLOGY, NIDASOSHI",
+      "district": "Other / Unmapped",
+      "projects": 24,
+      "sanctioned": 128500.0,
+      "sanctionedPresent": 23
+    },
+    {
+      "name": "RAJIV GANDHI INSTITUTE OF TECHNOLOGY, BENGALURU",
+      "district": "Bengaluru",
+      "projects": 24,
+      "sanctioned": 88000.0,
+      "sanctionedPresent": 15
+    },
+    {
+      "name": "INDIAN ACADEMY DEGREE COLLEGE AUTONOMOUS, BENGALURU",
+      "district": "Bengaluru",
+      "projects": 23,
+      "sanctioned": 17500.0,
+      "sanctionedPresent": 3
+    },
+    {
+      "name": "K.L.S. GOGTE INSTITUTE OF TECHNOLOGY, UDYAMBAG, BELAGAVI",
+      "district": "Belagavi",
+      "projects": 23,
+      "sanctioned": 118500.0,
+      "sanctionedPresent": 23
+    },
+    {
+      "name": "M.S. RAMAIAH UNIVERSITY OF APPLIED SCIENCES, BENGALURU",
+      "district": "Bengaluru",
+      "projects": 23,
+      "sanctioned": 109500.0,
+      "sanctionedPresent": 18
+    },
+    {
+      "name": "G. MADEGOWDA INSTITUTE OF TECHNOLOGY, MANDYA",
+      "district": "Mandya",
+      "projects": 21,
+      "sanctioned": 113500.0,
+      "sanctionedPresent": 21
+    },
+    {
+      "name": "P.E.S. COLLEGE OF ENGINEERING, MANDYA",
+      "district": "Mandya",
+      "projects": 21,
+      "sanctioned": 80000.0,
+      "sanctionedPresent": 15
+    },
+    {
+      "name": "RAJARAJESHWARI COLLEGE OF ENGINEERING, BENGALURU",
+      "district": "Bengaluru",
+      "projects": 21,
+      "sanctioned": 122000.0,
+      "sanctionedPresent": 21
+    },
+    {
+      "name": "SRINIVAS SCHOOL OF ENGINEERING, MANGALURU",
+      "district": "Dakshina Kannada",
+      "projects": 21,
+      "sanctioned": 87500.0,
+      "sanctionedPresent": 17
+    },
+    {
+      "name": "ANJUMAN INSTITUTE OF TECHNOLOGY AND MANAGEMENT, BHATKAL",
+      "district": "Uttara Kannada",
+      "projects": 20,
+      "sanctioned": 56000.0,
+      "sanctionedPresent": 10
+    },
+    {
+      "name": "R.N.S. INSTITUTE OF TECHNOLOGY, BENGALURU",
+      "district": "Bengaluru",
+      "projects": 20,
+      "sanctioned": 92500.0,
+      "sanctionedPresent": 18
+    },
+    {
+      "name": "BRINDAVAN COLLEGE OF ENGINEERING, BENGALURU",
+      "district": "Bengaluru",
+      "projects": 19,
+      "sanctioned": 80000.0,
+      "sanctionedPresent": 18
+    },
+    {
+      "name": "DAYANANDA SAGAR UNIVERSITY, RAMANAGARA",
+      "district": "Ramanagara",
+      "projects": 19,
+      "sanctioned": 85500.0,
+      "sanctionedPresent": 19
+    },
+    {
+      "name": "K.N.S. INSTITUTE OF TECHNOLOGY, BENGALURU",
+      "district": "Bengaluru",
+      "projects": 19,
+      "sanctioned": 47500.0,
+      "sanctionedPresent": 8
+    },
+    {
+      "name": "SHARNBASVA UNIVERSITY, KALABURAGI",
+      "district": "Kalaburagi",
+      "projects": 19,
+      "sanctioned": 39000.0,
+      "sanctionedPresent": 9
+    },
+    {
+      "name": "ST. JOSEPH ENGINEERING COLLEGE, MANGALURU",
+      "district": "Dakshina Kannada",
+      "projects": 19,
+      "sanctioned": 135000.0,
+      "sanctionedPresent": 19
+    },
+    {
+      "name": "C. BYREGOWDA INSTITUTE OF TECHNOLOGY, KOLAR",
+      "district": "Kolar",
+      "projects": 18,
+      "sanctioned": 63000.0,
+      "sanctionedPresent": 12
+    },
+    {
+      "name": "CAMBRIDGE INSTITUTE OF TECHNOLOGY, K.R. PURAM, BENGALURU",
+      "district": "Bengaluru",
+      "projects": 18,
+      "sanctioned": 84500.0,
+      "sanctionedPresent": 18
+    },
+    {
+      "name": "DAYANANDA SAGAR UNIVERSITY, BENGALURU",
+      "district": "Bengaluru",
+      "projects": 18,
+      "sanctioned": 57500.0,
+      "sanctionedPresent": 14
+    },
+    {
+      "name": "GIRIJABAI SAIL INSTITUTE OF TECHNOLOGY, KARWAR",
+      "district": "Uttara Kannada",
+      "projects": 18,
+      "sanctioned": 94000.0,
+      "sanctionedPresent": 17
+    },
+    {
+      "name": "S.T.J. INSTITUTE OF TECHNOLOGY, RANEBENNUR",
+      "district": "Other / Unmapped",
+      "projects": 18,
+      "sanctioned": 74000.0,
+      "sanctionedPresent": 14
+    },
+    {
+      "name": "VIDHYAVARDHAKA COLLEGE OF ENGINEERING, MYSURU",
+      "district": "Mysuru",
+      "projects": 18,
+      "sanctioned": 129500.0,
+      "sanctionedPresent": 18
+    },
+    {
+      "name": "AMRUTA INSTITUTE OF ENGINEERING AND MANAGEMENT SCIENCES, BIDADI",
+      "district": "Other / Unmapped",
+      "projects": 17,
+      "sanctioned": 67500.0,
+      "sanctionedPresent": 14
+    },
+    {
+      "name": "ANGADI INSTITUTE OF TECHNOLOGY AND MANAGEMENT, BELAGAVI",
+      "district": "Belagavi",
+      "projects": 17,
+      "sanctioned": 102000.0,
+      "sanctionedPresent": 17
+    },
+    {
+      "name": "B.M.S. COLLEGE OF ENGINEERING, BENGALURU",
+      "district": "Bengaluru",
+      "projects": 17,
+      "sanctioned": 88500.0,
+      "sanctionedPresent": 15
+    },
+    {
+      "name": "S.J.M. INSTITUTE OF TECHNOLOGY, CHITRADURGA",
+      "district": "Chitradurga",
+      "projects": 17,
+      "sanctioned": 89500.0,
+      "sanctionedPresent": 13
+    },
+    {
+      "name": "UNIVERSITY B.D.T. COLLEGE OF ENGINEERING, DAVANAGERE",
+      "district": "Davanagere",
+      "projects": 17,
+      "sanctioned": 94500.0,
+      "sanctionedPresent": 17
+    },
+    {
+      "name": "VIVEKANANDA INSTITUTE OF TECHNOLOGY, BENGALURU",
+      "district": "Bengaluru",
+      "projects": 17,
+      "sanctioned": 70500.0,
+      "sanctionedPresent": 13
+    },
+    {
+      "name": "A.P.S. COLLEGE OF ENGINEERING, BENGALURU",
+      "district": "Bengaluru",
+      "projects": 16,
+      "sanctioned": 55500.0,
+      "sanctionedPresent": 10
+    },
+    {
+      "name": "JAIN COLLEGE OF ENGINEERING, BELAGAVI",
+      "district": "Belagavi",
+      "projects": 16,
+      "sanctioned": 101500.0,
+      "sanctionedPresent": 16
+    },
+    {
+      "name": "K.L.S. GOGTE INSTITUTE OF TECHNOLOGY, BELAGAAVI",
+      "district": "Other / Unmapped",
+      "projects": 16,
+      "sanctioned": 49000.0,
+      "sanctionedPresent": 11
+    },
+    {
+      "name": "SRI JAYACHAMARAJENDRA COLLEGE OF ENGINEERING, MYSURU",
+      "district": "Mysuru",
+      "projects": 16,
+      "sanctioned": 88500.0,
+      "sanctionedPresent": 16
+    },
+    {
+      "name": "A.G.M. RURAL COLLEGE OF ENGINEERING AND TECHNOLOGY, HUBBALLI",
+      "district": "Dharwad",
+      "projects": 15,
+      "sanctioned": 64000.0,
+      "sanctionedPresent": 14
+    },
+    {
+      "name": "HIRASUGAR INSTITUTE OF TECHNOLOGY, BELAGAVI",
+      "district": "Belagavi",
+      "projects": 15,
+      "sanctioned": 74000.0,
+      "sanctionedPresent": 15
+    },
+    {
+      "name": "JAIN COLLEGE OF ENGINEERING AND RESEARCH, BELAGAAVI",
+      "district": "Other / Unmapped",
+      "projects": 15,
+      "sanctioned": 48000.0,
+      "sanctionedPresent": 11
+    },
+    {
+      "name": "B.L.D.E.A'S V.P. DR. P.G.HALAKATTI COLLEGE OF ENGINEERING AND TECHNOLOGY, VIJAYAPURA",
+      "district": "Vijayapura",
+      "projects": 14,
+      "sanctioned": 69000.0,
+      "sanctionedPresent": 14
+    },
+    {
+      "name": "BASAVAKALYAN ENGINEERING COLLEGE, BASAVAKALYAN",
+      "district": "Other / Unmapped",
+      "projects": 14,
+      "sanctioned": 89500.0,
+      "sanctionedPresent": 14
+    },
+    {
+      "name": "BASAVESHWARA ENGINEERING COLLEGE, BAGALKOT",
+      "district": "Bagalkot",
+      "projects": 14,
+      "sanctioned": 85500.0,
+      "sanctionedPresent": 14
+    },
+    {
+      "name": "G.S.S.S. INSTITUTE OF ENGINEERING AND TECHNOLOGY FO WOMEN, MYSURU",
+      "district": "Mysuru",
+      "projects": 14,
+      "sanctioned": null,
+      "sanctionedPresent": 0
+    },
+    {
+      "name": "KLE DR. M.S. SHESHGIRI COLLEGE OF ENGINEERING AND TECHNOLOGY, BELAGAVI",
+      "district": "Belagavi",
+      "projects": 14,
+      "sanctioned": 73000.0,
+      "sanctionedPresent": 14
+    },
+    {
+      "name": "KLS GOGTE INSTITUTE OF TECHNOLOGY, BELAGAVI",
+      "district": "Belagavi",
+      "projects": 14,
+      "sanctioned": 83500.0,
+      "sanctionedPresent": 14
+    },
+    {
+      "name": "R.V. COLLEGE OF ENGINEERING, BENGALURU",
+      "district": "Bengaluru",
+      "projects": 14,
+      "sanctioned": 69000.0,
+      "sanctionedPresent": 13
+    },
+    {
+      "name": "SHREE DEVI INSTITUTE OF TECHNOLOGY, MANGALURU",
+      "district": "Dakshina Kannada",
+      "projects": 14,
+      "sanctioned": 73500.0,
+      "sanctionedPresent": 14
+    },
+    {
+      "name": "AMC ENGINEERING COLLEGE, BENGALURU",
+      "district": "Bengaluru",
+      "projects": 13,
+      "sanctioned": 83500.0,
+      "sanctionedPresent": 13
+    },
+    {
+      "name": "B.G.S. INSTITUTE OF TECHNOLOGY, B. G. NAGARA, NAGAMANGALA TALUK, MANDYA",
+      "district": "Mandya",
+      "projects": 13,
+      "sanctioned": 58000.0,
+      "sanctionedPresent": 13
+    },
+    {
+      "name": "BASAVAKALYAN ENGINEERING COLLEGE, BASAVAKALYANA",
+      "district": "Other / Unmapped",
+      "projects": 13,
+      "sanctioned": 42000.0,
+      "sanctionedPresent": 8
+    },
+    {
+      "name": "MANIPAL INSTITUTE OF TECHNOLOGY, MANIPAL",
+      "district": "Udupi",
+      "projects": 13,
+      "sanctioned": 57000.0,
+      "sanctionedPresent": 10
+    },
+    {
+      "name": "N.I.E. INSTITUTE OF TECHNOLOGY, MYSURU",
+      "district": "Mysuru",
+      "projects": 13,
+      "sanctioned": 57000.0,
+      "sanctionedPresent": 10
+    },
+    {
+      "name": "RASTA - CENTER FOR ROAD TECHNOLOGY, BENGALURU",
+      "district": "Bengaluru",
+      "projects": 13,
+      "sanctioned": 61000.0,
+      "sanctionedPresent": 10
+    },
+    {
+      "name": "AMRITA VISHWA VIDYAPEETHAM BENGALURU CAMPUS, BENGALURU",
+      "district": "Bengaluru",
+      "projects": 12,
+      "sanctioned": 57000.0,
+      "sanctionedPresent": 10
+    },
+    {
+      "name": "B.G.S COLLEGE OF ENGINEERING & TECHNOLOGY, BENGALURU",
+      "district": "Bengaluru",
+      "projects": 12,
+      "sanctioned": 48000.0,
+      "sanctionedPresent": 12
+    },
+    {
+      "name": "DAVANGERE UNIVERSITY, DAVANAGERE",
+      "district": "Davanagere",
+      "projects": 12,
+      "sanctioned": 71000.0,
+      "sanctionedPresent": 11
+    },
+    {
+      "name": "GOPALAN COLLEGE OF ENGINEERING AND MANAGEMENT, BENGALURU",
+      "district": "Bengaluru",
+      "projects": 12,
+      "sanctioned": 67500.0,
+      "sanctionedPresent": 12
+    },
+    {
+      "name": "K.V.G. COLLEGE OF ENGINEERING, SULLIA, DAKSHINA KANNADA",
+      "district": "Dakshina Kannada",
+      "projects": 12,
+      "sanctioned": 47000.0,
+      "sanctionedPresent": 9
+    },
+    {
+      "name": "M.S. ENGINEERING COLLEGE, BENGALURU",
+      "district": "Bengaluru",
+      "projects": 12,
+      "sanctioned": 56500.0,
+      "sanctionedPresent": 11
+    },
+    {
+      "name": "P.A. COLLEGE OF ENGINEERING, MANGALURU",
+      "district": "Dakshina Kannada",
+      "projects": 12,
+      "sanctioned": 46000.0,
+      "sanctionedPresent": 8
+    },
+    {
+      "name": "RAO BAHADUR Y. MAHABALESHWARAPPA ENGINEERING COLLEGE, BALLARI",
+      "district": "Ballari",
+      "projects": 12,
+      "sanctioned": 48000.0,
+      "sanctionedPresent": 10
+    },
+    {
+      "name": "THE OXFORD COLLEGE OF SCIENCE, BENGALURU",
+      "district": "Bengaluru",
+      "projects": 12,
+      "sanctioned": 70000.0,
+      "sanctionedPresent": 12
+    },
+    {
+      "name": "BASAVESHWAR ENGINEERING COLLEGE, BAGALKOT",
+      "district": "Bagalkot",
+      "projects": 11,
+      "sanctioned": 48500.0,
+      "sanctionedPresent": 8
+    },
+    {
+      "name": "BASAVESHWARA ENGINEERING COLLEGE, BAGALKOTE",
+      "district": "Bagalkot",
+      "projects": 11,
+      "sanctioned": 62500.0,
+      "sanctionedPresent": 11
+    },
+    {
+      "name": "DAVANGERE UNIVERSITY, DAVANGERE",
+      "district": "Davanagere",
+      "projects": 11,
+      "sanctioned": 71500.0,
+      "sanctionedPresent": 11
+    },
+    {
+      "name": "DAYANANDA SAGAR UNIVERSITY, BENGALURU SOUTH",
+      "district": "Bengaluru",
+      "projects": 11,
+      "sanctioned": 45500.0,
+      "sanctionedPresent": 11
+    },
+    {
+      "name": "INDUS BUSINESS ACADEMY, BENGALURU",
+      "district": "Bengaluru",
+      "projects": 11,
+      "sanctioned": 43000.0,
+      "sanctionedPresent": 11
+    },
+    {
+      "name": "B.L.D.E.A'S V.P. DR. P. G. HALAKATTI COLLEGE OF ENGINEERING AND TECHNOLOGY, VIJAYAPURA",
+      "district": "Vijayapura",
+      "projects": 10,
+      "sanctioned": 44000.0,
+      "sanctionedPresent": 10
+    },
+    {
+      "name": "BILURU GURUBASAVA MAHASWAMIJI INSTITUTE OF TECHNOLOGY, BAGALKOT",
+      "district": "Bagalkot",
+      "projects": 10,
+      "sanctioned": 42500.0,
+      "sanctionedPresent": 8
+    },
+    {
+      "name": "CHRIST DEEMED TO BE UNIVERSITY, KENGERI CAMPUS, BENGALURU",
+      "district": "Bengaluru",
+      "projects": 10,
+      "sanctioned": 60500.0,
+      "sanctionedPresent": 10
+    },
+    {
+      "name": "GOVERNMENT ENGINEERING COLLEGE, KARWAR",
+      "district": "Uttara Kannada",
+      "projects": 10,
+      "sanctioned": 39000.0,
+      "sanctionedPresent": 8
+    },
+    {
+      "name": "SMT. KAMALA SRI VENKAPPA M. AGADI COLLEGE OF ENGINEERING AND TECHNOLOGY, GADAG",
+      "district": "Gadag",
+      "projects": 10,
+      "sanctioned": 51500.0,
+      "sanctionedPresent": 10
+    },
+    {
+      "name": "TONTADARAYA COLLEGE OF ENGINEERING, GADAG",
+      "district": "Gadag",
+      "projects": 10,
+      "sanctioned": 36500.0,
+      "sanctionedPresent": 8
+    },
+    {
+      "name": "B.V.V.S BILURUR GURUBASAVA MAHASWAMIJI INSTITUTE OF TECHNOLOGY, MUDHOL",
+      "district": "Other / Unmapped",
+      "projects": 9,
+      "sanctioned": 42500.0,
+      "sanctionedPresent": 9
+    },
+    {
+      "name": "CAMBRIDGE INSTITUTE OF TECHNOLOGY NORTH CAMPUS, DEVANAHALLI, BENGALURU RURAL",
+      "district": "Bengaluru",
+      "projects": 9,
+      "sanctioned": 41500.0,
+      "sanctionedPresent": 9
+    },
+    {
+      "name": "COORG INSTITUTE OF TECHNOLOGY, PONNAMPET",
+      "district": "Other / Unmapped",
+      "projects": 9,
+      "sanctioned": 61000.0,
+      "sanctionedPresent": 9
+    },
+    {
+      "name": "GITAM SCHOOL OF TECHNOLOGY, BENGALURU",
+      "district": "Bengaluru",
+      "projects": 9,
+      "sanctioned": 39500.0,
+      "sanctionedPresent": 8
+    },
+    {
+      "name": "JAIN INSTITUTE OF TECHNOLOGY, DAVANGERE",
+      "district": "Davanagere",
+      "projects": 9,
+      "sanctioned": 59000.0,
+      "sanctionedPresent": 8
+    },
+    {
+      "name": "KALPATARU INSTITUTE OF TECHNOLOGY, TIPTUR",
+      "district": "Tumakuru",
+      "projects": 9,
+      "sanctioned": 59500.0,
+      "sanctionedPresent": 9
+    },
+    {
+      "name": "KLE INSTITUTE OF TECHNOLOGY, HUBBALLI",
+      "district": "Dharwad",
+      "projects": 9,
+      "sanctioned": 45000.0,
+      "sanctionedPresent": 9
+    },
+    {
+      "name": "S.J.C. INSTITUTE OF TECHNOLOGY, CHIKKBALLAPUR",
+      "district": "Other / Unmapped",
+      "projects": 9,
+      "sanctioned": 54000.0,
+      "sanctionedPresent": 9
+    },
+    {
+      "name": "SHETTY INSTITUTE OF TECHNOLOGY, KALABURAGI",
+      "district": "Kalaburagi",
+      "projects": 9,
+      "sanctioned": 49500.0,
+      "sanctionedPresent": 8
+    },
+    {
+      "name": "VIJAYA VITTALA INSTITUTE OF TECHNOLOGY, BENGALURU",
+      "district": "Bengaluru",
+      "projects": 9,
+      "sanctioned": 54000.0,
+      "sanctionedPresent": 9
+    },
+    {
+      "name": "B.M.S. INSTITUTE OF TECHNOLOGY & MANAGEMENT, BENGALURU",
+      "district": "Bengaluru",
+      "projects": 8,
+      "sanctioned": 51000.0,
+      "sanctionedPresent": 8
+    },
+    {
+      "name": "BMS INSTITUTE OF TECHNOLOGY & MANAGEMENT, YELAHANKA, BENGALURU",
+      "district": "Bengaluru",
+      "projects": 8,
+      "sanctioned": 42500.0,
+      "sanctionedPresent": 8
+    },
+    {
+      "name": "GODUTAI ENGINEERING COLLEGE FOR WOMEN, KALABURAGI",
+      "district": "Kalaburagi",
+      "projects": 8,
+      "sanctioned": 35000.0,
+      "sanctionedPresent": 7
+    },
+    {
+      "name": "MAHARAJA INSTITUTE OF TECHNOLOGY, NANJANGUD TALUK, THANDAVAPURA",
+      "district": "Other / Unmapped",
+      "projects": 8,
+      "sanctioned": 42000.0,
+      "sanctionedPresent": 8
+    },
+    {
+      "name": "NAVKIS COLLEGE OF ENGINEERING, HASSAN",
+      "district": "Hassan",
+      "projects": 8,
+      "sanctioned": 31500.0,
+      "sanctionedPresent": 5
+    },
+    {
+      "name": "NMAM INSTITUTE OF TECHNOLOGY, NITTE",
+      "district": "Udupi",
+      "projects": 8,
+      "sanctioned": 39500.0,
+      "sanctionedPresent": 8
+    },
+    {
+      "name": "PROUDHADEVARAYA INSTITUTE OF TECHNOLOGY, HOSPETE",
+      "district": "Other / Unmapped",
+      "projects": 8,
+      "sanctioned": 47500.0,
+      "sanctionedPresent": 8
+    },
+    {
+      "name": "SAHYADRI COLLEGE OF ENGINEERING AND MANAGEMENT MANGALORE",
+      "district": "Dakshina Kannada",
+      "projects": 8,
+      "sanctioned": 52500.0,
+      "sanctionedPresent": 8
+    },
+    {
+      "name": "SHAIK COLLEGE OF ENGINEERING AND TECHNOLOGY, BELAGAVI",
+      "district": "Belagavi",
+      "projects": 8,
+      "sanctioned": 52000.0,
+      "sanctionedPresent": 8
+    },
+    {
+      "name": "SHRI MADHAWA VADIRAJA INSTITUTE OF TECHNOLOGY AND MANAGEMENT, UDUPI",
+      "district": "Udupi",
+      "projects": 8,
+      "sanctioned": 64500.0,
+      "sanctionedPresent": 8
+    },
+    {
+      "name": "VSM INSTITUTE OF TECHNOLOGY, NIPPANI",
+      "district": "Belagavi",
+      "projects": 8,
+      "sanctioned": 57000.0,
+      "sanctionedPresent": 8
+    },
+    {
+      "name": "B.M.S. INSTITUTE OF TECHNOLOGY AND MANAGEMENT, BENGALURU",
+      "district": "Bengaluru",
+      "projects": 7,
+      "sanctioned": 30500.0,
+      "sanctionedPresent": 6
+    },
+    {
+      "name": "BLDEA'S V P DR. P G HALAKATTI COLLEGE OF ENGINEERING AND TECHNOLOGY, VIJAYAPURA",
+      "district": "Vijayapura",
+      "projects": 7,
+      "sanctioned": 32500.0,
+      "sanctionedPresent": 7
+    },
+    {
+      "name": "CAUVERY INSTITUTE OF TECHNOLOGY, MANDYA",
+      "district": "Mandya",
+      "projects": 7,
+      "sanctioned": 14000.0,
+      "sanctionedPresent": 3
+    },
+    {
+      "name": "EAST WEST COLLEGE OF ENGINEERING, YELAHANKA, BENGALURU",
+      "district": "Bengaluru",
+      "projects": 7,
+      "sanctioned": 20500.0,
+      "sanctionedPresent": 4
+    },
+    {
+      "name": "GM INSTITUTE OF TECHNOLOGY, DAVANGERE",
+      "district": "Davanagere",
+      "projects": 7,
+      "sanctioned": 42500.0,
+      "sanctionedPresent": 7
+    },
+    {
+      "name": "K.L.S. VISHWANATHRAO DESHPANDE INSTITUTE OF TECHNOLOGY, HALIYAL",
+      "district": "Uttara Kannada",
+      "projects": 7,
+      "sanctioned": 37500.0,
+      "sanctionedPresent": 7
+    },
+    {
+      "name": "KLE SOCIETY'S KLE COLLEGE OF ENGINEERING AND TECHNOLOGY, CHIKODI",
+      "district": "Other / Unmapped",
+      "projects": 7,
+      "sanctioned": 39000.0,
+      "sanctionedPresent": 7
+    },
+    {
+      "name": "M.S RAMAIAH COLLEGE OF ARTS SCIENCE AND COMMERCE, BENGALURU",
+      "district": "Bengaluru",
+      "projects": 7,
+      "sanctioned": 44500.0,
+      "sanctionedPresent": 7
+    },
+    {
+      "name": "S.L.N. COLLEGE OF ENGINEERING, RAICHUR",
+      "district": "Raichur",
+      "projects": 7,
+      "sanctioned": 18500.0,
+      "sanctionedPresent": 4
+    },
+    {
+      "name": "SRI KRISHNA INSTITUTE OF TECHNOLOGY, BENGALURU",
+      "district": "Bengaluru",
+      "projects": 7,
+      "sanctioned": 23000.0,
+      "sanctionedPresent": 5
+    },
+    {
+      "name": "UNIVERSITY VISVESVARAYA COLLEGE OF ENGINEERING, BENGALURU",
+      "district": "Bengaluru",
+      "projects": 7,
+      "sanctioned": 17500.0,
+      "sanctionedPresent": 5
+    },
+    {
+      "name": "ALLIANCE UNIVERSITY, BENGALURU",
+      "district": "Bengaluru",
+      "projects": 6,
+      "sanctioned": 31000.0,
+      "sanctionedPresent": 6
+    },
+    {
+      "name": "B V BHOOMARADDI COLLEGE OF ENGINEERING, HUBBALLI",
+      "district": "Dharwad",
+      "projects": 6,
+      "sanctioned": 37000.0,
+      "sanctionedPresent": 6
+    },
+    {
+      "name": "BHEEMANNA KHANDRE INSTITUTE OF TECHNOLOGY, BHALKI",
+      "district": "Bidar",
+      "projects": 6,
+      "sanctioned": 16500.0,
+      "sanctionedPresent": 3
+    },
+    {
+      "name": "CHRIST (DEEMED TO BE UNIVERSITY), KENGERI CAMPUS, BENGALURU",
+      "district": "Bengaluru",
+      "projects": 6,
+      "sanctioned": 32000.0,
+      "sanctionedPresent": 6
+    },
+    {
+      "name": "GOVERNMENT ENGINEERING COLLEGE, HAVERI",
+      "district": "Haveri",
+      "projects": 6,
+      "sanctioned": 22500.0,
+      "sanctionedPresent": 4
+    },
+    {
+      "name": "JAIN (DEEMED - TO - BE UNIVERSITY), SCHOOL OF SCIENCES, J.C ROAD, BENGALURU",
+      "district": "Bengaluru",
+      "projects": 6,
+      "sanctioned": 36500.0,
+      "sanctionedPresent": 6
+    },
+    {
+      "name": "JYOTI NIVAS COLLEGE AUTONOMOUS, BENGALURU",
+      "district": "Bengaluru",
+      "projects": 6,
+      "sanctioned": 31000.0,
+      "sanctionedPresent": 6
+    },
+    {
+      "name": "K.L.E. SOCIETY'S S. NIJALINGAPPA COLLEGE, BENGALURU",
+      "district": "Bengaluru",
+      "projects": 6,
+      "sanctioned": 27000.0,
+      "sanctionedPresent": 6
+    },
+    {
+      "name": "K.L.E. TECHNOLOGICAL UNIVERSITY, HUBBALLI",
+      "district": "Dharwad",
+      "projects": 6,
+      "sanctioned": 23000.0,
+      "sanctionedPresent": 4
+    },
+    {
+      "name": "KLS VISHWANATHRAO DESHPANDE RURAL INSTITUTE OF TECHNOLOGY, UTTAR KANNADA",
+      "district": "Other / Unmapped",
+      "projects": 6,
+      "sanctioned": 29500.0,
+      "sanctionedPresent": 6
+    },
+    {
+      "name": "MVJ COLLEGE OF ENGINEERING, BENGALURU",
+      "district": "Bengaluru",
+      "projects": 6,
+      "sanctioned": 27000.0,
+      "sanctionedPresent": 6
+    },
+    {
+      "name": "NAVODAYA INSTITUTE OF TECHNOLOGY, RAICHUR",
+      "district": "Raichur",
+      "projects": 6,
+      "sanctioned": 20000.0,
+      "sanctionedPresent": 3
+    },
+    {
+      "name": "PROUDHADEVARAYA INSTITUTE OF TECHNOLOGY, HOSAPETE",
+      "district": "Vijayanagara",
+      "projects": 6,
+      "sanctioned": 18500.0,
+      "sanctionedPresent": 4
+    },
+    {
+      "name": "RR INSTITUTE OF TECHNOLOGY, BENGALURU",
+      "district": "Bengaluru",
+      "projects": 6,
+      "sanctioned": 31500.0,
+      "sanctionedPresent": 6
+    },
+    {
+      "name": "SDM COLLEGE OF ENGINEERING AND TECHNOLOGY, DHARWAD",
+      "district": "Dharwad",
+      "projects": 6,
+      "sanctioned": 35000.0,
+      "sanctionedPresent": 6
+    },
+    {
+      "name": "SIR M VISVESVARAYA INSTITUTE OF TECHNOLOGY, BENGALURU",
+      "district": "Bengaluru",
+      "projects": 6,
+      "sanctioned": 39500.0,
+      "sanctionedPresent": 6
+    },
+    {
+      "name": "SRI TARALABALU JAGADGURU INSTITUTE OF TECHNOLOGY, HAVERI",
+      "district": "Haveri",
+      "projects": 6,
+      "sanctioned": 22000.0,
+      "sanctionedPresent": 4
+    },
+    {
+      "name": "T. JOHN INSTITUTE OF TECHNOLOGY, BENGALURU",
+      "district": "Bengaluru",
+      "projects": 6,
+      "sanctioned": 30000.0,
+      "sanctionedPresent": 6
+    },
+    {
+      "name": "VIVEKANANDA INSTITUE OF TECHNOLOGY, BENGALURU",
+      "district": "Bengaluru",
+      "projects": 6,
+      "sanctioned": 26000.0,
+      "sanctionedPresent": 6
+    },
+    {
+      "name": "ACHARYA INSTITUTE OF TECHNOLOGY, SOLADEVANAHALLI, BENGALURU",
+      "district": "Bengaluru",
+      "projects": 5,
+      "sanctioned": 33000.0,
+      "sanctionedPresent": 5
+    },
+    {
+      "name": "ADMINISTRATIVE MANAGEMENT COLLEGE, BENGALURU",
+      "district": "Bengaluru",
+      "projects": 5,
+      "sanctioned": 29000.0,
+      "sanctionedPresent": 5
+    },
+    {
+      "name": "BAHUBALI COLLEGE OF ENGINEERING, SHRAVANABELAGOLA",
+      "district": "Other / Unmapped",
+      "projects": 5,
+      "sanctioned": 36000.0,
+      "sanctionedPresent": 5
+    },
+    {
+      "name": "BILURU GURUBASAVA MAHASWAMIJI INSTITUTE OF TECHNOLOGY, MUDHOL",
+      "district": "Other / Unmapped",
+      "projects": 5,
+      "sanctioned": 15500.0,
+      "sanctionedPresent": 4
+    },
+    {
+      "name": "CHANNABASAVESHWARA INSTITUTE OF TECHNOLOGY, GUBBI, TUMAKURU",
+      "district": "Tumakuru",
+      "projects": 5,
+      "sanctioned": 26000.0,
+      "sanctionedPresent": 5
+    },
+    {
+      "name": "H.K.E SOCIETY'S SIR M. VISVESVARAYA COLLEGE OF ENGINEERING, RAICHUR",
+      "district": "Raichur",
+      "projects": 5,
+      "sanctioned": 22000.0,
+      "sanctionedPresent": 5
+    },
+    {
+      "name": "KALPATARU INSTITUTE OF TECHNOLOGY, TUMAKURU",
+      "district": "Tumakuru",
+      "projects": 5,
+      "sanctioned": 24000.0,
+      "sanctionedPresent": 4
+    },
+    {
+      "name": "M.S. RAMAIAH COLLEGE OF ARTS, SCIENCE AND COMMERCE, BENGALURU",
+      "district": "Bengaluru",
+      "projects": 5,
+      "sanctioned": 13000.0,
+      "sanctionedPresent": 2
+    },
+    {
+      "name": "MAHARAJA INSTITUTE OF TECHNOLOGY, THANDAVAPURA",
+      "district": "Other / Unmapped",
+      "projects": 5,
+      "sanctioned": null,
+      "sanctionedPresent": 0
+    },
+    {
+      "name": "MARATHA MANDAL ENGINEERING COLLEGE, BELAGAAVI",
+      "district": "Other / Unmapped",
+      "projects": 5,
+      "sanctioned": 22000.0,
+      "sanctionedPresent": 4
+    },
+    {
+      "name": "N.D.R.K. INSTITUTE OF TECHNOLOGY, HASSAN",
+      "district": "Hassan",
+      "projects": 5,
+      "sanctioned": 19000.0,
+      "sanctionedPresent": 5
+    },
+    {
+      "name": "POOJYA DODDAPPA APPA COLLEGE OF ENGINEERING, KALABURGI",
+      "district": "Other / Unmapped",
+      "projects": 5,
+      "sanctioned": 27000.0,
+      "sanctionedPresent": 5
+    },
+    {
+      "name": "PRESIDENCY UNIVERSITY, BENGALURU",
+      "district": "Bengaluru",
+      "projects": 5,
+      "sanctioned": 25000.0,
+      "sanctionedPresent": 4
+    },
+    {
+      "name": "R.T.E. SOCIETY'S, RURAL ENGINEERING COLLEGE, HULKOTI, GADAG",
+      "district": "Gadag",
+      "projects": 5,
+      "sanctioned": 11000.0,
+      "sanctionedPresent": 2
+    },
+    {
+      "name": "R.V. INSTITUTE OF TECHNOLOGY AND MANAGEMENT, BENGALURU",
+      "district": "Bengaluru",
+      "projects": 5,
+      "sanctioned": 22000.0,
+      "sanctionedPresent": 5
+    },
+    {
+      "name": "RAJEEV INSTITUTE OF TECHNOLOGY, HASSAN",
+      "district": "Hassan",
+      "projects": 5,
+      "sanctioned": 14000.0,
+      "sanctionedPresent": 3
+    },
+    {
+      "name": "SMT. KAMALA & SRI VENKAPPA M. AGADI COLLEGE OF ENGINEERING AND TECHNOLOGY, LAXMESWAR",
+      "district": "Other / Unmapped",
+      "projects": 5,
+      "sanctioned": 23000.0,
+      "sanctionedPresent": 5
+    },
+    {
+      "name": "ST. JOSEPH ENGINEERING COLLEGE, MANGALORE",
+      "district": "Dakshina Kannada",
+      "projects": 5,
+      "sanctioned": 35000.0,
+      "sanctionedPresent": 5
+    },
+    {
+      "name": "ALLIANCE COLLEGE OF ENGINEERING AND DESIGN, ALLIANCE UNIVERSITY, BENGALURU",
+      "district": "Bengaluru",
+      "projects": 4,
+      "sanctioned": 15500.0,
+      "sanctionedPresent": 3
+    },
+    {
+      "name": "AMRITA SCHOOL OF ENGINEERING, BENGALURU",
+      "district": "Bengaluru",
+      "projects": 4,
+      "sanctioned": 26000.0,
+      "sanctionedPresent": 4
+    },
+    {
+      "name": "ATME COLLEGE OF ENGINEERING, MYSURU",
+      "district": "Mysuru",
+      "projects": 4,
+      "sanctioned": 26000.0,
+      "sanctionedPresent": 4
+    },
+    {
+      "name": "BAHUBALI COLLEGE OF ENGINEERING, SHRAVANBELAGOLA",
+      "district": "Other / Unmapped",
+      "projects": 4,
+      "sanctioned": 14500.0,
+      "sanctionedPresent": 3
+    },
+    {
+      "name": "BHEEMANNA KHANDRE INSTITUTE OF TECHNOLOGY, BHALKI, BIDAR",
+      "district": "Bidar",
+      "projects": 4,
+      "sanctioned": 30500.0,
+      "sanctionedPresent": 4
+    },
+    {
+      "name": "BMS COLLEGE OF ENGINEERING, BASAVANAGUDI, BENGALURU",
+      "district": "Bengaluru",
+      "projects": 4,
+      "sanctioned": 26000.0,
+      "sanctionedPresent": 4
+    },
+    {
+      "name": "CHRIST (DEEMED TO BE UNIVERSITY), BENGALURU",
+      "district": "Bengaluru",
+      "projects": 4,
+      "sanctioned": 18500.0,
+      "sanctionedPresent": 3
+    },
+    {
+      "name": "G.S.S.S. INSTITUTE OF ENGINEERING & TECHNOLOGY FOR WOMEN, MYSURU",
+      "district": "Mysuru",
+      "projects": 4,
+      "sanctioned": 18000.0,
+      "sanctionedPresent": 4
+    },
+    {
+      "name": "K.V.G. COLLEGE OF ENGINEERING, SULLIA",
+      "district": "Dakshina Kannada",
+      "projects": 4,
+      "sanctioned": 29000.0,
+      "sanctionedPresent": 4
+    },
+    {
+      "name": "KAMMAVARI SANGHA INSTITUTE OF TECHNOLOGY, BENGALURU",
+      "district": "Bengaluru",
+      "projects": 4,
+      "sanctioned": 21000.0,
+      "sanctionedPresent": 4
+    },
+    {
+      "name": "KRISTU JAYANTI COLLEGE AUTONOMOUS, BENGALURU",
+      "district": "Bengaluru",
+      "projects": 4,
+      "sanctioned": 21500.0,
+      "sanctionedPresent": 4
+    },
+    {
+      "name": "KRISTU JAYANTI COLLEGE, AUTONOMOUS, KOTHANUR PO, BENGALURU",
+      "district": "Bengaluru",
+      "projects": 4,
+      "sanctioned": 27500.0,
+      "sanctionedPresent": 4
+    },
+    {
+      "name": "MAHARAJA INSTITUTE OF TECHNOLOGY, THANDAVAPURA, MYSURU",
+      "district": "Mysuru",
+      "projects": 4,
+      "sanctioned": 11000.0,
+      "sanctionedPresent": 2
+    },
+    {
+      "name": "MARATHA MANDAL ENGINEERING COLLEGE, BELAGAVI",
+      "district": "Belagavi",
+      "projects": 4,
+      "sanctioned": 16000.0,
+      "sanctionedPresent": 4
+    },
+    {
+      "name": "NAGARJUNA COLLEGE OF ENGINEERING AND TECHNOLGY DEVANAHALLI",
+      "district": "Other / Unmapped",
+      "projects": 4,
+      "sanctioned": 19000.0,
+      "sanctionedPresent": 4
+    },
+    {
+      "name": "R.L. JALAPPA INSTITUTE OF TECHNOLOGY, DODDABALLAPURA, BENGALURU",
+      "district": "Bengaluru",
+      "projects": 4,
+      "sanctioned": 8000.0,
+      "sanctionedPresent": 3
+    },
+    {
+      "name": "RAO BAHADDUR Y. MAHABALESHWARAPPA ENGINEERING COLLEGE, BALLARI",
+      "district": "Ballari",
+      "projects": 4,
+      "sanctioned": 24500.0,
+      "sanctionedPresent": 4
+    },
+    {
+      "name": "SCHOOL OF ENGINEERING AND TECHNOLOGY, JAIN UNIVERSITY, BENGALURU",
+      "district": "Bengaluru",
+      "projects": 4,
+      "sanctioned": 23500.0,
+      "sanctionedPresent": 4
+    },
+    {
+      "name": "SHRI PILLAPPA COLLEGE OF ENGINEERING, BENGALURU",
+      "district": "Bengaluru",
+      "projects": 4,
+      "sanctioned": 20500.0,
+      "sanctionedPresent": 4
+    },
+    {
+      "name": "SJC INSTITUTE OF TECHNOLOGY, CHIKKABALLAPUR",
+      "district": "Other / Unmapped",
+      "projects": 4,
+      "sanctioned": 19500.0,
+      "sanctionedPresent": 4
+    },
+    {
+      "name": "ADITYA COLLEGE OF ENGINEERING AND TECHNOLOGY, BENGALURU",
+      "district": "Bengaluru",
+      "projects": 3,
+      "sanctioned": 13500.0,
+      "sanctionedPresent": 3
+    },
+    {
+      "name": "APPA INSTITUTE OF ENGINEERING AND TECHNOLOGY, KALABURAGI",
+      "district": "Kalaburagi",
+      "projects": 3,
+      "sanctioned": 9500.0,
+      "sanctionedPresent": 2
+    },
+    {
+      "name": "B.G.S SCIENCE ACADEMY AND RESEARCH CENTER, CHIKKABALLAPURA",
+      "district": "Chikkaballapura",
+      "projects": 3,
+      "sanctioned": 16000.0,
+      "sanctionedPresent": 3
+    },
+    {
+      "name": "DAYANADA SAGAR ACADEMY OF TECHNOLOGY AND MANAGEMENT, BENGALURU",
+      "district": "Bengaluru",
+      "projects": 3,
+      "sanctioned": 15000.0,
+      "sanctionedPresent": 3
+    },
+    {
+      "name": "GITAM SCHOOL OF TECHNOLOGY, BENGALURU RURAL",
+      "district": "Bengaluru",
+      "projects": 3,
+      "sanctioned": 16000.0,
+      "sanctionedPresent": 3
+    },
+    {
+      "name": "HKBK COLLEGE OF ENGINEERING, BENGALURU",
+      "district": "Bengaluru",
+      "projects": 3,
+      "sanctioned": 13500.0,
+      "sanctionedPresent": 3
+    },
+    {
+      "name": "J.S.S. SCIENCE AND TECHNOLOGY UNIVERSITY (FORMERLY SJCE), MYSURU",
+      "district": "Mysuru",
+      "projects": 3,
+      "sanctioned": 11500.0,
+      "sanctionedPresent": 3
+    },
+    {
+      "name": "JAIN A.G.M. INSTITUTE OF TECHNOLOGY, JAMAKHANDI",
+      "district": "Other / Unmapped",
+      "projects": 3,
+      "sanctioned": 28000.0,
+      "sanctionedPresent": 3
+    },
+    {
+      "name": "JAIN COLLEGE OF ENGINEERING AND RESEARCH, BELAGAVI",
+      "district": "Belagavi",
+      "projects": 3,
+      "sanctioned": 14500.0,
+      "sanctionedPresent": 3
+    },
+    {
+      "name": "KARNATAK UNIVERSITY, DHARWAD",
+      "district": "Dharwad",
+      "projects": 3,
+      "sanctioned": 20000.0,
+      "sanctionedPresent": 3
+    },
+    {
+      "name": "MAHARAJA INSTITUTE OF TECHNOLOGY THANDAVAPURA",
+      "district": "Other / Unmapped",
+      "projects": 3,
+      "sanctioned": 15000.0,
+      "sanctionedPresent": 3
+    },
+    {
+      "name": "MARATHA MANDAL'S ENGINEERING COLLEGE, BELAGAVI",
+      "district": "Belagavi",
+      "projects": 3,
+      "sanctioned": 16000.0,
+      "sanctionedPresent": 3
+    },
+    {
+      "name": "PADMASHREE INSTITUTE OF MANAGEMENT AND SCIENCES, BENGALURU",
+      "district": "Bengaluru",
+      "projects": 3,
+      "sanctioned": 8000.0,
+      "sanctionedPresent": 1
+    },
+    {
+      "name": "PROUDHADEVARAYA INSTITUTE OF TECHNOLOGY, HOSPETE, BALLARI",
+      "district": "Ballari",
+      "projects": 3,
+      "sanctioned": null,
+      "sanctionedPresent": 0
+    },
+    {
+      "name": "R.L. JALAPPA INSTITUTE OF TECHNOLOGY, DODDABALLAPURA",
+      "district": "Other / Unmapped",
+      "projects": 3,
+      "sanctioned": 13000.0,
+      "sanctionedPresent": 2
+    },
+    {
+      "name": "RANI CHANNAMMA UNIVERSITY, BELAGAAVI",
+      "district": "Other / Unmapped",
+      "projects": 3,
+      "sanctioned": 22000.0,
+      "sanctionedPresent": 3
+    },
+    {
+      "name": "SAMBHARAM INSTITUTE OF TECHNOLOGY, BENGALURU",
+      "district": "Bengaluru",
+      "projects": 3,
+      "sanctioned": 15000.0,
+      "sanctionedPresent": 3
+    },
+    {
+      "name": "V.S.M'S SOMASHEKHAR R. KOTHIWALE INSTITUTE OF TECHNOLOGY, NIPANI, BELAGAVI",
+      "district": "Belagavi",
+      "projects": 3,
+      "sanctioned": 15000.0,
+      "sanctionedPresent": 3
+    },
+    {
+      "name": "V.S.M'S SOMASHEKHAR R. KOTHIWALE INSTITUTE OF TECHNOLOGY, NIPPANI, BELAGAAVI",
+      "district": "Belagavi",
+      "projects": 3,
+      "sanctioned": null,
+      "sanctionedPresent": 0
+    },
+    {
+      "name": "VEERAPPA NISTY ENGNINEERING COLLEGE, YADGIR",
+      "district": "Yadgir",
+      "projects": 3,
+      "sanctioned": 10000.0,
+      "sanctionedPresent": 2
+    },
+    {
+      "name": "ACS COLLEGE OF ENGINEERING, BENGALURU",
+      "district": "Bengaluru",
+      "projects": 2,
+      "sanctioned": 13000.0,
+      "sanctionedPresent": 2
+    },
+    {
+      "name": "AMRUTHA INSTITUTE OF ENGINEERING AND MANAGEMENT SCIENCE, BIDADI",
+      "district": "Other / Unmapped",
+      "projects": 2,
+      "sanctioned": 5000.0,
+      "sanctionedPresent": 1
+    },
+    {
+      "name": "C.M.S. BUSINESS SCHOOL, JAIN (DEEMED-TO-BE UNIVERSITY), BENGALURU",
+      "district": "Bengaluru",
+      "projects": 2,
+      "sanctioned": 8500.0,
+      "sanctionedPresent": 2
+    },
+    {
+      "name": "CAMBRIDGE INSTITUTE OF TECHNOLOGY NORTH CAMPUS, DEVANAHALLI, BENGALURU",
+      "district": "Bengaluru",
+      "projects": 2,
+      "sanctioned": null,
+      "sanctionedPresent": 0
+    },
+    {
+      "name": "CANARA ENGINEERING COLLEGE, BANTWAL",
+      "district": "Dakshina Kannada",
+      "projects": 2,
+      "sanctioned": 10500.0,
+      "sanctionedPresent": 2
+    },
+    {
+      "name": "GANDHI INSTITUTE OF TECHNOLOGY AND MANAGEMENT, GITAM OFF CAMPUS, BENGALURU",
+      "district": "Bengaluru",
+      "projects": 2,
+      "sanctioned": 10000.0,
+      "sanctionedPresent": 2
+    },
+    {
+      "name": "GODUTAI ENGINEERING COLLEGE FOR WOMEN, KALABURGI",
+      "district": "Other / Unmapped",
+      "projects": 2,
+      "sanctioned": 11500.0,
+      "sanctionedPresent": 2
+    },
+    {
+      "name": "GOVERNMENT ENGINEERING COLLEGE, DODDAMANNUGUDDE, RAMANAGARA",
+      "district": "Ramanagara",
+      "projects": 2,
+      "sanctioned": 8500.0,
+      "sanctionedPresent": 2
+    },
+    {
+      "name": "GOVERNMENT ENGINEERING COLLEGE, K.R. PET, MANDYA",
+      "district": "Mandya",
+      "projects": 2,
+      "sanctioned": 10000.0,
+      "sanctionedPresent": 1
+    },
+    {
+      "name": "GOVERNMENT ENGINEERING COLLEGE, MOSALEHOSAHALLI, HASSAN",
+      "district": "Hassan",
+      "projects": 2,
+      "sanctioned": 10500.0,
+      "sanctionedPresent": 2
+    },
+    {
+      "name": "GOVERNMENT ENGINEERING COLLEGE, TALAKAL, KOPPALA",
+      "district": "Koppal",
+      "projects": 2,
+      "sanctioned": 9500.0,
+      "sanctionedPresent": 2
+    },
+    {
+      "name": "GOVERNMENT S.K.S.J.T. INSTITUTE, BENGALURU",
+      "district": "Bengaluru",
+      "projects": 2,
+      "sanctioned": null,
+      "sanctionedPresent": 0
+    },
+    {
+      "name": "H.K.E'S S.L.N. COLLEGE OF ENGINEERING, RAICHUR",
+      "district": "Raichur",
+      "projects": 2,
+      "sanctioned": 7000.0,
+      "sanctionedPresent": 2
+    },
+    {
+      "name": "H.M.S. INSTITUTE OF TECHNOLOGY, TUMKAURU",
+      "district": "Other / Unmapped",
+      "projects": 2,
+      "sanctioned": 5000.0,
+      "sanctionedPresent": 1
+    },
+    {
+      "name": "HMS INSTITUTE OF TECHNOLOGY, TUMAKURU",
+      "district": "Tumakuru",
+      "projects": 2,
+      "sanctioned": 10000.0,
+      "sanctionedPresent": 2
+    },
+    {
+      "name": "JAIN (DEEMED-TO-BE UNIVERSITY), BENGALURU SOUTH",
+      "district": "Bengaluru",
+      "projects": 2,
+      "sanctioned": 15000.0,
+      "sanctionedPresent": 2
+    },
+    {
+      "name": "JAIN DEEMED TO BE UNIVERSITY FACULTY OF ENGINEERING AND TECHNOLOGY, RAMANAGARA",
+      "district": "Ramanagara",
+      "projects": 2,
+      "sanctioned": 14000.0,
+      "sanctionedPresent": 2
+    },
+    {
+      "name": "K.L.E'S P.C. JABIN SCIENCE COLLEGE, HUBBALLI",
+      "district": "Dharwad",
+      "projects": 2,
+      "sanctioned": 13500.0,
+      "sanctionedPresent": 2
+    },
+    {
+      "name": "KARNATAK ARTS SCIENCE AND COMMERCE COLLEGE, BIDAR",
+      "district": "Bidar",
+      "projects": 2,
+      "sanctioned": 9500.0,
+      "sanctionedPresent": 2
+    },
+    {
+      "name": "KARNATAKA STATE AKKAMAHADEVI WOMEN UNIVERSITY, VIJAYAPURA",
+      "district": "Vijayapura",
+      "projects": 2,
+      "sanctioned": 14000.0,
+      "sanctionedPresent": 2
+    },
+    {
+      "name": "KNS INSTITUTE OF TECHNOLOGY, BENGALURU",
+      "district": "Bengaluru",
+      "projects": 2,
+      "sanctioned": 9000.0,
+      "sanctionedPresent": 2
+    },
+    {
+      "name": "KRISTU JAYANTI COLLEGE (AUTONOMOUS), BENGALURU",
+      "district": "Bengaluru",
+      "projects": 2,
+      "sanctioned": 15000.0,
+      "sanctionedPresent": 2
+    },
+    {
+      "name": "M.S. RAMAIAH COLLEGE OF ARTS SCIENCE AND COMMERCE, BENGALURU",
+      "district": "Bengaluru",
+      "projects": 2,
+      "sanctioned": 9000.0,
+      "sanctionedPresent": 2
+    },
+    {
+      "name": "MAHARAJA INSTITUTE OF TECHNOLOGY, MYSORE",
+      "district": "Mysuru",
+      "projects": 2,
+      "sanctioned": 12000.0,
+      "sanctionedPresent": 2
+    },
+    {
+      "name": "MAHARANI LAKSHMI AMMANI COLLEGE FOR WOMEN, BENGALURU",
+      "district": "Bengaluru",
+      "projects": 2,
+      "sanctioned": 7000.0,
+      "sanctionedPresent": 1
+    },
+    {
+      "name": "MAHARANI LAKSHMI AMMANNI COLLEGE FOR WOMEN AUTONOMOUS, BENGALURU",
+      "district": "Bengaluru",
+      "projects": 2,
+      "sanctioned": 12500.0,
+      "sanctionedPresent": 2
+    },
+    {
+      "name": "MARATHA MANDAL'S ENGINEERING COLLEGE, BELAGAAVI",
+      "district": "Other / Unmapped",
+      "projects": 2,
+      "sanctioned": 6000.0,
+      "sanctionedPresent": 1
+    },
+    {
+      "name": "MS ENGINEERING COLLEGE, BENGALURU",
+      "district": "Bengaluru",
+      "projects": 2,
+      "sanctioned": 11000.0,
+      "sanctionedPresent": 2
+    },
+    {
+      "name": "PES COLLEGE OF ENGINEERING, MANDYA",
+      "district": "Mandya",
+      "projects": 2,
+      "sanctioned": 13500.0,
+      "sanctionedPresent": 2
+    },
+    {
+      "name": "PES INSTITUTE OF TECHNOLOGY AND MANAGEMENT, SHIVAMOGGA",
+      "district": "Shivamogga",
+      "projects": 2,
+      "sanctioned": 10000.0,
+      "sanctionedPresent": 2
+    },
+    {
+      "name": "RAO BAHADUR Y MAHABALESWARAPPA ENGINEERING COLLEGE, BALLARI",
+      "district": "Ballari",
+      "projects": 2,
+      "sanctioned": 10500.0,
+      "sanctionedPresent": 2
+    },
+    {
+      "name": "RNS INSTITUTE OF TECHNOLOGY, BENGALURU",
+      "district": "Bengaluru",
+      "projects": 2,
+      "sanctioned": 11000.0,
+      "sanctionedPresent": 2
+    },
+    {
+      "name": "RURAL ENGINEERING COLLEGE, HULKOTI",
+      "district": "Other / Unmapped",
+      "projects": 2,
+      "sanctioned": 10000.0,
+      "sanctionedPresent": 2
+    },
+    {
+      "name": "S T J INSTITUTE OF TECHNOLOGY, RANEBENNUR",
+      "district": "Other / Unmapped",
+      "projects": 2,
+      "sanctioned": 11000.0,
+      "sanctionedPresent": 2
+    },
+    {
+      "name": "S.E.A. COLLEGE OF ENGINEERING AND TECHNOLOGY, BENGALURU",
+      "district": "Bengaluru",
+      "projects": 2,
+      "sanctioned": 8000.0,
+      "sanctionedPresent": 2
+    },
+    {
+      "name": "SAIRAM COLLEGE OF ENGINEERING, BENGALURU",
+      "district": "Bengaluru",
+      "projects": 2,
+      "sanctioned": 13000.0,
+      "sanctionedPresent": 2
+    },
+    {
+      "name": "SHETTY INSTITUTE OF TECHNOLOGY, KALABURGI",
+      "district": "Other / Unmapped",
+      "projects": 2,
+      "sanctioned": 12000.0,
+      "sanctionedPresent": 2
+    },
+    {
+      "name": "SJB INSTITUTE OF TECHNOLOGY, KENGERI, BENGALURU",
+      "district": "Bengaluru",
+      "projects": 2,
+      "sanctioned": 13500.0,
+      "sanctionedPresent": 2
+    },
+    {
+      "name": "SJM INSTITUTE OF TECHNOLOGY, CHITRADURGA",
+      "district": "Chitradurga",
+      "projects": 2,
+      "sanctioned": 14000.0,
+      "sanctionedPresent": 2
+    },
+    {
+      "name": "UNIVERSITY COLLEGE OF SCIENCE, TUMAKURU",
+      "district": "Tumakuru",
+      "projects": 2,
+      "sanctioned": 13500.0,
+      "sanctionedPresent": 2
+    },
+    {
+      "name": "VEERAPPA NISTY ENGINEERING COLLEGE, SHORAPUR",
+      "district": "Other / Unmapped",
+      "projects": 2,
+      "sanctioned": 10000.0,
+      "sanctionedPresent": 2
+    },
+    {
+      "name": "AGM RURAL COLLEGE OF ENGINEERING & TECHNOLOGY, VARUR, HUBBALLI",
+      "district": "Dharwad",
+      "projects": 1,
+      "sanctioned": 6000.0,
+      "sanctionedPresent": 1
+    },
+    {
+      "name": "AMRITA SCHOOL OF ENGINEERING, AMRITA VISHWA VIDYAPEETHAM, BENGALURU",
+      "district": "Bengaluru",
+      "projects": 1,
+      "sanctioned": null,
+      "sanctionedPresent": 0
+    },
+    {
+      "name": "AMRITA VISHWA VIDYAPEETHAM, MYSURU",
+      "district": "Mysuru",
+      "projects": 1,
+      "sanctioned": 6000.0,
+      "sanctionedPresent": 1
+    },
+    {
+      "name": "APPA INSTITUTE OF ENGINEERING AND TECHNOLOGY, KALABURGI",
+      "district": "Other / Unmapped",
+      "projects": 1,
+      "sanctioned": 4500.0,
+      "sanctionedPresent": 1
+    },
+    {
+      "name": "APS COLLEGE OF ENGINEERING, BENGALURU",
+      "district": "Bengaluru",
+      "projects": 1,
+      "sanctioned": 7000.0,
+      "sanctionedPresent": 1
+    },
+    {
+      "name": "B.M.S. EVENING COLLEGE OF ENGINEERING, BULL TEMPLE ROAD, BENGALURU",
+      "district": "Bengaluru",
+      "projects": 1,
+      "sanctioned": null,
+      "sanctionedPresent": 0
+    },
+    {
+      "name": "BAHUBALI COLLEGE OF ENGINEERING, HASSAN",
+      "district": "Hassan",
+      "projects": 1,
+      "sanctioned": null,
+      "sanctionedPresent": 0
+    },
+    {
+      "name": "BALLARI INSTITUTE OF TECHNOLOGY & MANAGEMENT, BALLARI",
+      "district": "Ballari",
+      "projects": 1,
+      "sanctioned": 7000.0,
+      "sanctionedPresent": 1
+    },
+    {
+      "name": "BALLARI INSTITUTE OF TECHNOLOGY AND MANAGEMENT, BELLARY",
+      "district": "Ballari",
+      "projects": 1,
+      "sanctioned": 6500.0,
+      "sanctionedPresent": 1
+    },
+    {
+      "name": "BANGALORE UNIVERSITY, BENGALURU",
+      "district": "Bengaluru",
+      "projects": 1,
+      "sanctioned": 7000.0,
+      "sanctionedPresent": 1
+    },
+    {
+      "name": "BGS INSTITUTE OF TECHNOLOGY, MANDYA",
+      "district": "Mandya",
+      "projects": 1,
+      "sanctioned": 5500.0,
+      "sanctionedPresent": 1
+    },
+    {
+      "name": "BILURU GURUBASAVA MAHASWAMIJI INSTITUTION OF TECHNOLOGY, BAGALKOTE",
+      "district": "Bagalkot",
+      "projects": 1,
+      "sanctioned": 7000.0,
+      "sanctionedPresent": 1
+    },
+    {
+      "name": "C.M.S BUSINESS SCHOOL, JAIN (DEEMED-TO-BE UNIVERSITY), BENGALURU",
+      "district": "Bengaluru",
+      "projects": 1,
+      "sanctioned": 3500.0,
+      "sanctionedPresent": 1
+    },
+    {
+      "name": "CMR INSTITUTE OF TECHNOLOGY, BENGALURU",
+      "district": "Bengaluru",
+      "projects": 1,
+      "sanctioned": 4500.0,
+      "sanctionedPresent": 1
+    },
+    {
+      "name": "CMS BUSINESS SCHOOL, JAIN (DEEMED-TO-BE UNIVERSITY), BENGALURU",
+      "district": "Bengaluru",
+      "projects": 1,
+      "sanctioned": 4000.0,
+      "sanctionedPresent": 1
+    },
+    {
+      "name": "EAST POINT COLLEGE OF ENGINEERING FOR WOMEN, BENGALURU",
+      "district": "Bengaluru",
+      "projects": 1,
+      "sanctioned": 5500.0,
+      "sanctionedPresent": 1
+    },
+    {
+      "name": "EAST WEST FIRST GRADE COLLEGE OF SCIENCE, BENGALURU",
+      "district": "Bengaluru",
+      "projects": 1,
+      "sanctioned": 6000.0,
+      "sanctionedPresent": 1
+    },
+    {
+      "name": "FACULTY OF ENGINEERING AND TECHNOLOGY, SHARANABASAVA UNIVERSITY, KALABURAGI",
+      "district": "Kalaburagi",
+      "projects": 1,
+      "sanctioned": 5000.0,
+      "sanctionedPresent": 1
+    },
+    {
+      "name": "G MADEGOWDA INSTITUTE OF TECHNOLOGY, MANDYA",
+      "district": "Mandya",
+      "projects": 1,
+      "sanctioned": null,
+      "sanctionedPresent": 0
+    },
+    {
+      "name": "GANDHI INSTITUTE OF TECHNOLOGY AND MANAGEMENT GITAM OFF CAMPUS, BENGALURU",
+      "district": "Bengaluru",
+      "projects": 1,
+      "sanctioned": null,
+      "sanctionedPresent": 0
+    },
+    {
+      "name": "GOVERNMENT ENGINEERING COLLEGE, CHAMARAJANAGARA",
+      "district": "Chamarajanagar",
+      "projects": 1,
+      "sanctioned": 5000.0,
+      "sanctionedPresent": 1
+    },
+    {
+      "name": "GOVERNMENT ENGINEERING COLLEGE, HUVINAHADAGALI, BALLARI",
+      "district": "Ballari",
+      "projects": 1,
+      "sanctioned": null,
+      "sanctionedPresent": 0
+    },
+    {
+      "name": "GOVERNMENT ENGINEERING COLLEGE, K.R. PETE",
+      "district": "Other / Unmapped",
+      "projects": 1,
+      "sanctioned": 6000.0,
+      "sanctionedPresent": 1
+    },
+    {
+      "name": "GOVERNMENT ENGINEERING COLLEGE, KUSHALNAGAR",
+      "district": "Other / Unmapped",
+      "projects": 1,
+      "sanctioned": 8000.0,
+      "sanctionedPresent": 1
+    },
+    {
+      "name": "GOVERNMENT ENGINEERING COLLEGE, RAICHUR",
+      "district": "Raichur",
+      "projects": 1,
+      "sanctioned": 7000.0,
+      "sanctionedPresent": 1
+    },
+    {
+      "name": "GOVT. SRI KRISHNARAJENDRA SILVER JUBLIEE TECHNOLOGICAL INSTITUTE, BENGALURU",
+      "district": "Bengaluru",
+      "projects": 1,
+      "sanctioned": 8500.0,
+      "sanctionedPresent": 1
+    },
+    {
+      "name": "GSSS INSTITUTE OF ENGINEERING AND TECHNOLOGY FOR WOMEN, MYSURU",
+      "district": "Mysuru",
+      "projects": 1,
+      "sanctioned": 4500.0,
+      "sanctionedPresent": 1
+    },
+    {
+      "name": "GURU NANAK FIRST GRADE COLLEGE, BIDAR",
+      "district": "Bidar",
+      "projects": 1,
+      "sanctioned": 7000.0,
+      "sanctionedPresent": 1
+    },
+    {
+      "name": "IMPACT COLLEGE OF ENGINEERING AND APPLIED SCIENCES, BENGALURU",
+      "district": "Bengaluru",
+      "projects": 1,
+      "sanctioned": 2500.0,
+      "sanctionedPresent": 1
+    },
+    {
+      "name": "JAIN (DEEMED TO BE UNIVERSITY), FACULTY OF ENGINEERING AND TECHNOLOGY, RAMANAGARA",
+      "district": "Ramanagara",
+      "projects": 1,
+      "sanctioned": 6500.0,
+      "sanctionedPresent": 1
+    },
+    {
+      "name": "JNANAVIKAS INSTITUTE OF TECHNOLOGY, BIDADI",
+      "district": "Other / Unmapped",
+      "projects": 1,
+      "sanctioned": 5000.0,
+      "sanctionedPresent": 1
+    },
+    {
+      "name": "KAHERS JAWAHARLAL NEHRU MEDICAL COLLEGE, BELAGAVI",
+      "district": "Belagavi",
+      "projects": 1,
+      "sanctioned": 7000.0,
+      "sanctionedPresent": 1
+    },
+    {
+      "name": "KARNATAKA LAW SOCIETY'S INSTITUTE OF MANAGEMENT EDUCATION AND RESEARCH (KLS-IMER), BELGAUM",
+      "district": "Belagavi",
+      "projects": 1,
+      "sanctioned": 4000.0,
+      "sanctionedPresent": 1
+    },
+    {
+      "name": "KARNATAKA STATE OPEN UNIVERSITY, MYSURU",
+      "district": "Mysuru",
+      "projects": 1,
+      "sanctioned": 6500.0,
+      "sanctionedPresent": 1
+    },
+    {
+      "name": "KARNATAKA STATE RURAL DEVELOPMENT AND PANCHAYAT RAJ UNIVERSITY (KSRDPRU), GADAG",
+      "district": "Gadag",
+      "projects": 1,
+      "sanctioned": 8500.0,
+      "sanctionedPresent": 1
+    },
+    {
+      "name": "KHAJA BANDA NAWAZ COLLEGE OF ENGINEERING, KALABURGI",
+      "district": "Other / Unmapped",
+      "projects": 1,
+      "sanctioned": 5500.0,
+      "sanctionedPresent": 1
+    },
+    {
+      "name": "KHAJA BANDANAWAZ UNIVERSITY, KALABURGI",
+      "district": "Other / Unmapped",
+      "projects": 1,
+      "sanctioned": 5000.0,
+      "sanctionedPresent": 1
+    },
+    {
+      "name": "KITTUR RANI CHANNAMMA COLLEGE OF HORTICULTURE, BELAGAVI",
+      "district": "Belagavi",
+      "projects": 1,
+      "sanctioned": null,
+      "sanctionedPresent": 0
+    },
+    {
+      "name": "LINGARAJ APPA ENGINEERING COLLEGE, BIDAR",
+      "district": "Bidar",
+      "projects": 1,
+      "sanctioned": 3500.0,
+      "sanctionedPresent": 1
+    },
+    {
+      "name": "MAHARANI LAKSHMI AMMANNI COLLEGE FOR WOMEN, BENGALURU",
+      "district": "Bengaluru",
+      "projects": 1,
+      "sanctioned": 8000.0,
+      "sanctionedPresent": 1
+    },
+    {
+      "name": "MANIPAL INSTITUTE OF TECHNOLOGY, MAHE, MANIPAL",
+      "district": "Udupi",
+      "projects": 1,
+      "sanctioned": 5000.0,
+      "sanctionedPresent": 1
+    },
+    {
+      "name": "NAGARJUNA DEGREE COLLEGE, YELAHANKA, BENGALURU",
+      "district": "Bengaluru",
+      "projects": 1,
+      "sanctioned": 4000.0,
+      "sanctionedPresent": 1
+    },
+    {
+      "name": "NATIONAL INSTITUTE OF TECHNOLOGY KARNATAKA (NITK) SURATHKAL",
+      "district": "Other / Unmapped",
+      "projects": 1,
+      "sanctioned": 7500.0,
+      "sanctionedPresent": 1
+    },
+    {
+      "name": "NATIONAL SCHOOL OF BUSINESS, BENGALURU",
+      "district": "Bengaluru",
+      "projects": 1,
+      "sanctioned": null,
+      "sanctionedPresent": 0
+    },
+    {
+      "name": "NDRK INSTITUTE OF TECHNOLOGY, HASSAN",
+      "district": "Hassan",
+      "projects": 1,
+      "sanctioned": 3000.0,
+      "sanctionedPresent": 1
+    },
+    {
+      "name": "NIE INSTITUTE OF TECHNOLOGY, MYSURU",
+      "district": "Mysuru",
+      "projects": 1,
+      "sanctioned": 4000.0,
+      "sanctionedPresent": 1
+    },
+    {
+      "name": "PA COLLEGE OF ENGINEERING MANGALORE",
+      "district": "Dakshina Kannada",
+      "projects": 1,
+      "sanctioned": 6000.0,
+      "sanctionedPresent": 1
+    },
+    {
+      "name": "PES INSTITUTE OF TECHNOLOGY, BENGALURU",
+      "district": "Bengaluru",
+      "projects": 1,
+      "sanctioned": 6500.0,
+      "sanctionedPresent": 1
+    },
+    {
+      "name": "RASTA - CENTRE FOR ROAD TECHNOLOGY, BENGALURU",
+      "district": "Bengaluru",
+      "projects": 1,
+      "sanctioned": 7000.0,
+      "sanctionedPresent": 1
+    },
+    {
+      "name": "REVA INSTITUTE OF TECHNOLOGY AND MANAGEMENT, BENGALURU",
+      "district": "Bengaluru",
+      "projects": 1,
+      "sanctioned": 6500.0,
+      "sanctionedPresent": 1
+    },
+    {
+      "name": "SCHOOL OF ENGINEERING AND TECHNOLOGY, JAIN (DEEMED-TO-BE UNIVERSITY), BENGALURU",
+      "district": "Bengaluru",
+      "projects": 1,
+      "sanctioned": 6000.0,
+      "sanctionedPresent": 1
+    },
+    {
+      "name": "SDM INSTITUTE OF TECHNOLOGY, UJIRE",
+      "district": "Other / Unmapped",
+      "projects": 1,
+      "sanctioned": 5500.0,
+      "sanctionedPresent": 1
+    },
+    {
+      "name": "SHAIKH COLLEGE OF ENGINEERING AND TECHNOLOGY, BELAGAAVI",
+      "district": "Other / Unmapped",
+      "projects": 1,
+      "sanctioned": 5000.0,
+      "sanctionedPresent": 1
+    },
+    {
+      "name": "SHAIKH COLLEGE OF ENGINEERING AND TECHNOLOGY, BELAGAVI",
+      "district": "Belagavi",
+      "projects": 1,
+      "sanctioned": 7000.0,
+      "sanctionedPresent": 1
+    },
+    {
+      "name": "SHRI MADHWA VADIRAJA INSTITUTE OF TECHNOLOGY AND MANAGEMENT, BANTAKAL",
+      "district": "Udupi",
+      "projects": 1,
+      "sanctioned": 5500.0,
+      "sanctionedPresent": 1
+    },
+    {
+      "name": "T JOHN INSTITUTE OF TECHNOLOGY, BENGALURU",
+      "district": "Bengaluru",
+      "projects": 1,
+      "sanctioned": 7000.0,
+      "sanctionedPresent": 1
+    },
+    {
+      "name": "UNIVERSITY BDT COLLEGE OF ENGINEERING, DAVANAGERE",
+      "district": "Davanagere",
+      "projects": 1,
+      "sanctioned": 7000.0,
+      "sanctionedPresent": 1
+    },
+    {
+      "name": "V.T.U. P.G. CENTRE, MYSURU",
+      "district": "Mysuru",
+      "projects": 1,
+      "sanctioned": 8000.0,
+      "sanctionedPresent": 1
+    },
+    {
+      "name": "VIJAYANAGARA SHRI KHRISHNADEVARAYA UNIVERSITY, BALLARI",
+      "district": "Ballari",
+      "projects": 1,
+      "sanctioned": 5500.0,
+      "sanctionedPresent": 1
+    },
+    {
+      "name": "VISVESVARAYA TECHNOLOGICAL UNIVERSITY CENTRE FOR P.G. STUDIES, MYSURU",
+      "district": "Mysuru",
+      "projects": 1,
+      "sanctioned": 5000.0,
+      "sanctionedPresent": 1
+    },
+    {
+      "name": "YUVARAJA'S COLLEGE, MYSURU",
+      "district": "Mysuru",
+      "projects": 1,
+      "sanctioned": 7500.0,
+      "sanctionedPresent": 1
+    }
+  ],
+  "departments": [
+    {
+      "name": "ECE",
+      "value": 2134,
+      "percent": 19.1
+    },
+    {
+      "name": "CSE",
+      "value": 2107,
+      "percent": 18.8
+    },
+    {
+      "name": "ME",
+      "value": 1904,
+      "percent": 17.0
+    },
+    {
+      "name": "CIVIL",
+      "value": 1237,
+      "percent": 11.1
+    },
+    {
+      "name": "Other departments",
+      "value": 3812,
+      "percent": 34.1
+    }
+  ],
+  "districts": [
+    {
+      "name": "Bengaluru",
+      "projects": 3954,
+      "share": 42.2
+    },
+    {
+      "name": "Bidar",
+      "projects": 947,
+      "share": 10.1
+    },
+    {
+      "name": "Dakshina Kannada",
+      "projects": 882,
+      "share": 9.4
+    },
+    {
+      "name": "Udupi",
+      "projects": 727,
+      "share": 7.8
+    },
+    {
+      "name": "Other mapped",
+      "projects": 2868,
+      "share": 30.6
+    }
+  ],
+  "releaseCollegeRecords": 125
+}

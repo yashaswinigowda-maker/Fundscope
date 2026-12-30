@@ -1,0 +1,11 @@
+spp_series,academic_year,total_records,missing_sanctioned,missing_released,missing_college,missing_district,payment_history_available
+40S,2016-17,539,539,539,0,44,False
+41S,2017-18,591,0,591,410,424,False
+42S,2018-19,699,0,699,59,112,False
+43S,2019-20,998,156,998,0,108,True
+44S,2020-21,1189,196,1189,0,88,True
+45S,2021-22,1153,1152,1153,0,96,True
+46S,2022-23,1404,1403,1404,731,743,True
+47S,2023-24,1488,1486,1488,0,77,True
+48S,2024-25,1703,1702,1703,2,96,True
+49S,2025-26,1430,1430,1430,0,28,True

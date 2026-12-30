@@ -1,0 +1,29 @@
+# FundScope — Free & Open-Source Dependencies
+# NOTE: Do NOT add PyTorch or sentence-transformers (exceeds Render 512 MB RAM limit).
+
+# PDF Extraction & Data Processing
+pymupdf>=1.24.0
+pdfplumber>=0.11.0
+pandas>=2.2.0
+numpy>=1.26.0
+openpyxl>=3.1.0
+streamlit>=1.57.0
+
+# Backend API
+fastapi>=0.115.0
+uvicorn>=0.32.0
+python-dotenv>=1.0.0
+
+# Database (PostgreSQL)
+sqlalchemy>=2.0.0
+psycopg2-binary>=2.9.0
+
+# RAG, Embeddings & Agents (Lightweight ONNX)
+langchain>=0.3.0
+langgraph>=0.2.0
+chromadb>=0.5.0
+fastembed>=0.3.0
+groq>=0.11.0
+
+# Testing
+pytest>=8.0.0
